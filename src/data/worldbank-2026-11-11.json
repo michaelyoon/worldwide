@@ -1,0 +1,4781 @@
+{
+  "format": 1,
+  "source": "World Bank API v2",
+  "retrievedAt": "2026-11-12T04:25:42.328Z",
+  "urls": [
+    "https://api.worldbank.org/v2/country?format=json&per_page=20000",
+    "https://api.worldbank.org/v2/country/all/indicator/PA.NUS.PPP?mrnev=1&format=json&per_page=20000",
+    "https://api.worldbank.org/v2/country/all/indicator/PA.NUS.FCRF?mrnev=1&format=json&per_page=20000"
+  ],
+  "countries": [
+    {
+      "id": "ABW",
+      "iso2Code": "AW",
+      "name": "Aruba",
+      "incomeLevel": {
+        "id": "HIC",
+        "value": "High income"
+      }
+    },
+    {
+      "id": "AFE",
+      "iso2Code": "ZH",
+      "name": "Africa Eastern and Southern",
+      "incomeLevel": {
+        "id": "NA",
+        "value": "Aggregates"
+      }
+    },
+    {
+      "id": "AFG",
+      "iso2Code": "AF",
+      "name": "Afghanistan",
+      "incomeLevel": {
+        "id": "LIC",
+        "value": "Low income"
+      }
+    },
+    {
+      "id": "AFR",
+      "iso2Code": "A9",
+      "name": "Africa",
+      "incomeLevel": {
+        "id": "NA",
+        "value": "Aggregates"
+      }
+    },
+    {
+      "id": "AFW",
+      "iso2Code": "ZI",
+      "name": "Africa Western and Central",
+      "incomeLevel": {
+        "id": "NA",
+        "value": "Aggregates"
+      }
+    },
+    {
+      "id": "AGO",
+      "iso2Code": "AO",
+      "name": "Angola",
+      "incomeLevel": {
+        "id": "LMC",
+        "value": "Lower middle income"
+      }
+    },
+    {
+      "id": "ALB",
+      "iso2Code": "AL",
+      "name": "Albania",
+      "incomeLevel": {
+        "id": "UMC",
+        "value": "Upper middle income"
+      }
+    },
+    {
+      "id": "AND",
+      "iso2Code": "AD",
+      "name": "Andorra",
+      "incomeLevel": {
+        "id": "HIC",
+        "value": "High income"
+      }
+    },
+    {
+      "id": "ARB",
+      "iso2Code": "1A",
+      "name": "Arab World",
+      "incomeLevel": {
+        "id": "NA",
+        "value": "Aggregates"
+      }
+    },
+    {
+      "id": "ARE",
+      "iso2Code": "AE",
+      "name": "United Arab Emirates",
+      "incomeLevel": {
+        "id": "HIC",
+        "value": "High income"
+      }
+    },
+    {
+      "id": "ARG",
+      "iso2Code": "AR",
+      "name": "Argentina",
+      "incomeLevel": {
+        "id": "UMC",
+        "value": "Upper middle income"
+      }
+    },
+    {
+      "id": "ARM",
+      "iso2Code": "AM",
+      "name": "Armenia",
+      "incomeLevel": {
+        "id": "UMC",
+        "value": "Upper middle income"
+      }
+    },
+    {
+      "id": "ASM",
+      "iso2Code": "AS",
+      "name": "American Samoa",
+      "incomeLevel": {
+        "id": "HIC",
+        "value": "High income"
+      }
+    },
+    {
+      "id": "ATG",
+      "iso2Code": "AG",
+      "name": "Antigua and Barbuda",
+      "incomeLevel": {
+        "id": "HIC",
+        "value": "High income"
+      }
+    },
+    {
+      "id": "AUS",
+      "iso2Code": "AU",
+      "name": "Australia",
+      "incomeLevel": {
+        "id": "HIC",
+        "value": "High income"
+      }
+    },
+    {
+      "id": "AUT",
+      "iso2Code": "AT",
+      "name": "Austria",
+      "incomeLevel": {
+        "id": "HIC",
+        "value": "High income"
+      }
+    },
+    {
+      "id": "AZE",
+      "iso2Code": "AZ",
+      "name": "Azerbaijan",
+      "incomeLevel": {
+        "id": "UMC",
+        "value": "Upper middle income"
+      }
+    },
+    {
+      "id": "BDI",
+      "iso2Code": "BI",
+      "name": "Burundi",
+      "incomeLevel": {
+        "id": "LIC",
+        "value": "Low income"
+      }
+    },
+    {
+      "id": "BEA",
+      "iso2Code": "B4",
+      "name": "East Asia & Pacific (IBRD-only countries)",
+      "incomeLevel": {
+        "id": "NA",
+        "value": "Aggregates"
+      }
+    },
+    {
+      "id": "BEC",
+      "iso2Code": "B7",
+      "name": "Europe & Central Asia (IBRD-only countries)",
+      "incomeLevel": {
+        "id": "NA",
+        "value": "Aggregates"
+      }
+    },
+    {
+      "id": "BEL",
+      "iso2Code": "BE",
+      "name": "Belgium",
+      "incomeLevel": {
+        "id": "HIC",
+        "value": "High income"
+      }
+    },
+    {
+      "id": "BEN",
+      "iso2Code": "BJ",
+      "name": "Benin",
+      "incomeLevel": {
+        "id": "LMC",
+        "value": "Lower middle income"
+      }
+    },
+    {
+      "id": "BFA",
+      "iso2Code": "BF",
+      "name": "Burkina Faso",
+      "incomeLevel": {
+        "id": "LIC",
+        "value": "Low income"
+      }
+    },
+    {
+      "id": "BGD",
+      "iso2Code": "BD",
+      "name": "Bangladesh",
+      "incomeLevel": {
+        "id": "LMC",
+        "value": "Lower middle income"
+      }
+    },
+    {
+      "id": "BGR",
+      "iso2Code": "BG",
+      "name": "Bulgaria",
+      "incomeLevel": {
+        "id": "HIC",
+        "value": "High income"
+      }
+    },
+    {
+      "id": "BHI",
+      "iso2Code": "B1",
+      "name": "IBRD countries classified as high income",
+      "incomeLevel": {
+        "id": "NA",
+        "value": "Aggregates"
+      }
+    },
+    {
+      "id": "BHR",
+      "iso2Code": "BH",
+      "name": "Bahrain",
+      "incomeLevel": {
+        "id": "HIC",
+        "value": "High income"
+      }
+    },
+    {
+      "id": "BHS",
+      "iso2Code": "BS",
+      "name": "Bahamas, The",
+      "incomeLevel": {
+        "id": "HIC",
+        "value": "High income"
+      }
+    },
+    {
+      "id": "BIH",
+      "iso2Code": "BA",
+      "name": "Bosnia and Herzegovina",
+      "incomeLevel": {
+        "id": "UMC",
+        "value": "Upper middle income"
+      }
+    },
+    {
+      "id": "BLA",
+      "iso2Code": "B2",
+      "name": "Latin America & the Caribbean (IBRD-only countries)",
+      "incomeLevel": {
+        "id": "NA",
+        "value": "Aggregates"
+      }
+    },
+    {
+      "id": "BLR",
+      "iso2Code": "BY",
+      "name": "Belarus",
+      "incomeLevel": {
+        "id": "UMC",
+        "value": "Upper middle income"
+      }
+    },
+    {
+      "id": "BLZ",
+      "iso2Code": "BZ",
+      "name": "Belize",
+      "incomeLevel": {
+        "id": "UMC",
+        "value": "Upper middle income"
+      }
+    },
+    {
+      "id": "BMN",
+      "iso2Code": "B3",
+      "name": "Middle East, North Africa, Afghanistan & Pakistan (IBRD only)",
+      "incomeLevel": {
+        "id": "NA",
+        "value": "Aggregates"
+      }
+    },
+    {
+      "id": "BMU",
+      "iso2Code": "BM",
+      "name": "Bermuda",
+      "incomeLevel": {
+        "id": "HIC",
+        "value": "High income"
+      }
+    },
+    {
+      "id": "BOL",
+      "iso2Code": "BO",
+      "name": "Bolivia",
+      "incomeLevel": {
+        "id": "LMC",
+        "value": "Lower middle income"
+      }
+    },
+    {
+      "id": "BRA",
+      "iso2Code": "BR",
+      "name": "Brazil",
+      "incomeLevel": {
+        "id": "UMC",
+        "value": "Upper middle income"
+      }
+    },
+    {
+      "id": "BRB",
+      "iso2Code": "BB",
+      "name": "Barbados",
+      "incomeLevel": {
+        "id": "HIC",
+        "value": "High income"
+      }
+    },
+    {
+      "id": "BRN",
+      "iso2Code": "BN",
+      "name": "Brunei Darussalam",
+      "incomeLevel": {
+        "id": "HIC",
+        "value": "High income"
+      }
+    },
+    {
+      "id": "BSS",
+      "iso2Code": "B6",
+      "name": "Sub-Saharan Africa (IBRD-only countries)",
+      "incomeLevel": {
+        "id": "NA",
+        "value": "Aggregates"
+      }
+    },
+    {
+      "id": "BTN",
+      "iso2Code": "BT",
+      "name": "Bhutan",
+      "incomeLevel": {
+        "id": "LMC",
+        "value": "Lower middle income"
+      }
+    },
+    {
+      "id": "BWA",
+      "iso2Code": "BW",
+      "name": "Botswana",
+      "incomeLevel": {
+        "id": "UMC",
+        "value": "Upper middle income"
+      }
+    },
+    {
+      "id": "CAA",
+      "iso2Code": "C9",
+      "name": "Sub-Saharan Africa (IFC classification)",
+      "incomeLevel": {
+        "id": "NA",
+        "value": "Aggregates"
+      }
+    },
+    {
+      "id": "CAF",
+      "iso2Code": "CF",
+      "name": "Central African Republic",
+      "incomeLevel": {
+        "id": "LIC",
+        "value": "Low income"
+      }
+    },
+    {
+      "id": "CAN",
+      "iso2Code": "CA",
+      "name": "Canada",
+      "incomeLevel": {
+        "id": "HIC",
+        "value": "High income"
+      }
+    },
+    {
+      "id": "CEA",
+      "iso2Code": "C4",
+      "name": "East Asia and the Pacific (IFC classification)",
+      "incomeLevel": {
+        "id": "NA",
+        "value": "Aggregates"
+      }
+    },
+    {
+      "id": "CEB",
+      "iso2Code": "B8",
+      "name": "Central Europe and the Baltics",
+      "incomeLevel": {
+        "id": "NA",
+        "value": "Aggregates"
+      }
+    },
+    {
+      "id": "CEU",
+      "iso2Code": "C5",
+      "name": "Europe and Central Asia (IFC classification)",
+      "incomeLevel": {
+        "id": "NA",
+        "value": "Aggregates"
+      }
+    },
+    {
+      "id": "CHE",
+      "iso2Code": "CH",
+      "name": "Switzerland",
+      "incomeLevel": {
+        "id": "HIC",
+        "value": "High income"
+      }
+    },
+    {
+      "id": "CHI",
+      "iso2Code": "JG",
+      "name": "Channel Islands",
+      "incomeLevel": {
+        "id": "HIC",
+        "value": "High income"
+      }
+    },
+    {
+      "id": "CHL",
+      "iso2Code": "CL",
+      "name": "Chile",
+      "incomeLevel": {
+        "id": "HIC",
+        "value": "High income"
+      }
+    },
+    {
+      "id": "CHN",
+      "iso2Code": "CN",
+      "name": "China",
+      "incomeLevel": {
+        "id": "UMC",
+        "value": "Upper middle income"
+      }
+    },
+    {
+      "id": "CIV",
+      "iso2Code": "CI",
+      "name": "Cote d'Ivoire",
+      "incomeLevel": {
+        "id": "LMC",
+        "value": "Lower middle income"
+      }
+    },
+    {
+      "id": "CLA",
+      "iso2Code": "C6",
+      "name": "Latin America and the Caribbean (IFC classification)",
+      "incomeLevel": {
+        "id": "NA",
+        "value": "Aggregates"
+      }
+    },
+    {
+      "id": "CME",
+      "iso2Code": "C7",
+      "name": "Middle East and North Africa (IFC classification)",
+      "incomeLevel": {
+        "id": "NA",
+        "value": "Aggregates"
+      }
+    },
+    {
+      "id": "CMR",
+      "iso2Code": "CM",
+      "name": "Cameroon",
+      "incomeLevel": {
+        "id": "LMC",
+        "value": "Lower middle income"
+      }
+    },
+    {
+      "id": "COD",
+      "iso2Code": "CD",
+      "name": "Congo, Dem. Rep.",
+      "incomeLevel": {
+        "id": "LIC",
+        "value": "Low income"
+      }
+    },
+    {
+      "id": "COG",
+      "iso2Code": "CG",
+      "name": "Congo, Rep.",
+      "incomeLevel": {
+        "id": "LMC",
+        "value": "Lower middle income"
+      }
+    },
+    {
+      "id": "COL",
+      "iso2Code": "CO",
+      "name": "Colombia",
+      "incomeLevel": {
+        "id": "UMC",
+        "value": "Upper middle income"
+      }
+    },
+    {
+      "id": "COM",
+      "iso2Code": "KM",
+      "name": "Comoros",
+      "incomeLevel": {
+        "id": "LMC",
+        "value": "Lower middle income"
+      }
+    },
+    {
+      "id": "CPV",
+      "iso2Code": "CV",
+      "name": "Cabo Verde",
+      "incomeLevel": {
+        "id": "UMC",
+        "value": "Upper middle income"
+      }
+    },
+    {
+      "id": "CRI",
+      "iso2Code": "CR",
+      "name": "Costa Rica",
+      "incomeLevel": {
+        "id": "HIC",
+        "value": "High income"
+      }
+    },
+    {
+      "id": "CSA",
+      "iso2Code": "C8",
+      "name": "South Asia (IFC classification)",
+      "incomeLevel": {
+        "id": "NA",
+        "value": "Aggregates"
+      }
+    },
+    {
+      "id": "CSS",
+      "iso2Code": "S3",
+      "name": "Caribbean small states",
+      "incomeLevel": {
+        "id": "NA",
+        "value": "Aggregates"
+      }
+    },
+    {
+      "id": "CUB",
+      "iso2Code": "CU",
+      "name": "Cuba",
+      "incomeLevel": {
+        "id": "UMC",
+        "value": "Upper middle income"
+      }
+    },
+    {
+      "id": "CUW",
+      "iso2Code": "CW",
+      "name": "Curacao",
+      "incomeLevel": {
+        "id": "HIC",
+        "value": "High income"
+      }
+    },
+    {
+      "id": "CYM",
+      "iso2Code": "KY",
+      "name": "Cayman Islands",
+      "incomeLevel": {
+        "id": "HIC",
+        "value": "High income"
+      }
+    },
+    {
+      "id": "CYP",
+      "iso2Code": "CY",
+      "name": "Cyprus",
+      "incomeLevel": {
+        "id": "HIC",
+        "value": "High income"
+      }
+    },
+    {
+      "id": "CZE",
+      "iso2Code": "CZ",
+      "name": "Czechia",
+      "incomeLevel": {
+        "id": "HIC",
+        "value": "High income"
+      }
+    },
+    {
+      "id": "DEA",
+      "iso2Code": "D4",
+      "name": "East Asia & Pacific (IDA-eligible countries)",
+      "incomeLevel": {
+        "id": "NA",
+        "value": "Aggregates"
+      }
+    },
+    {
+      "id": "DEC",
+      "iso2Code": "D7",
+      "name": "Europe & Central Asia (IDA-eligible countries)",
+      "incomeLevel": {
+        "id": "NA",
+        "value": "Aggregates"
+      }
+    },
+    {
+      "id": "DEU",
+      "iso2Code": "DE",
+      "name": "Germany",
+      "incomeLevel": {
+        "id": "HIC",
+        "value": "High income"
+      }
+    },
+    {
+      "id": "DJI",
+      "iso2Code": "DJ",
+      "name": "Djibouti",
+      "incomeLevel": {
+        "id": "LMC",
+        "value": "Lower middle income"
+      }
+    },
+    {
+      "id": "DLA",
+      "iso2Code": "D2",
+      "name": "Latin America & the Caribbean (IDA-eligible countries)",
+      "incomeLevel": {
+        "id": "NA",
+        "value": "Aggregates"
+      }
+    },
+    {
+      "id": "DMA",
+      "iso2Code": "DM",
+      "name": "Dominica",
+      "incomeLevel": {
+        "id": "UMC",
+        "value": "Upper middle income"
+      }
+    },
+    {
+      "id": "DMN",
+      "iso2Code": "D3",
+      "name": "Middle East, North Africa, Afghanistan & Pakistan (IDA total)",
+      "incomeLevel": {
+        "id": "NA",
+        "value": "Aggregates"
+      }
+    },
+    {
+      "id": "DNK",
+      "iso2Code": "DK",
+      "name": "Denmark",
+      "incomeLevel": {
+        "id": "HIC",
+        "value": "High income"
+      }
+    },
+    {
+      "id": "DNS",
+      "iso2Code": "N6",
+      "name": "IDA countries in Sub-Saharan Africa not classified as fragile situations ",
+      "incomeLevel": {
+        "id": "NA",
+        "value": "Aggregates"
+      }
+    },
+    {
+      "id": "DOM",
+      "iso2Code": "DO",
+      "name": "Dominican Republic",
+      "incomeLevel": {
+        "id": "UMC",
+        "value": "Upper middle income"
+      }
+    },
+    {
+      "id": "DSA",
+      "iso2Code": "D5",
+      "name": "South Asia (IDA-eligible countries)",
+      "incomeLevel": {
+        "id": "NA",
+        "value": "Aggregates"
+      }
+    },
+    {
+      "id": "DSF",
+      "iso2Code": "F6",
+      "name": "IDA countries in Sub-Saharan Africa classified as fragile situations ",
+      "incomeLevel": {
+        "id": "NA",
+        "value": "Aggregates"
+      }
+    },
+    {
+      "id": "DSS",
+      "iso2Code": "D6",
+      "name": "Sub-Saharan Africa (IDA-eligible countries)",
+      "incomeLevel": {
+        "id": "NA",
+        "value": "Aggregates"
+      }
+    },
+    {
+      "id": "DZA",
+      "iso2Code": "DZ",
+      "name": "Algeria",
+      "incomeLevel": {
+        "id": "UMC",
+        "value": "Upper middle income"
+      }
+    },
+    {
+      "id": "EAP",
+      "iso2Code": "4E",
+      "name": "East Asia & Pacific (excluding high income)",
+      "incomeLevel": {
+        "id": "NA",
+        "value": "Aggregates"
+      }
+    },
+    {
+      "id": "EAR",
+      "iso2Code": "V2",
+      "name": "Early-demographic dividend",
+      "incomeLevel": {
+        "id": "NA",
+        "value": "Aggregates"
+      }
+    },
+    {
+      "id": "EAS",
+      "iso2Code": "Z4",
+      "name": "East Asia & Pacific",
+      "incomeLevel": {
+        "id": "NA",
+        "value": "Aggregates"
+      }
+    },
+    {
+      "id": "ECA",
+      "iso2Code": "7E",
+      "name": "Europe & Central Asia (excluding high income)",
+      "incomeLevel": {
+        "id": "NA",
+        "value": "Aggregates"
+      }
+    },
+    {
+      "id": "ECS",
+      "iso2Code": "Z7",
+      "name": "Europe & Central Asia",
+      "incomeLevel": {
+        "id": "NA",
+        "value": "Aggregates"
+      }
+    },
+    {
+      "id": "ECU",
+      "iso2Code": "EC",
+      "name": "Ecuador",
+      "incomeLevel": {
+        "id": "UMC",
+        "value": "Upper middle income"
+      }
+    },
+    {
+      "id": "EGY",
+      "iso2Code": "EG",
+      "name": "Egypt, Arab Rep.",
+      "incomeLevel": {
+        "id": "LMC",
+        "value": "Lower middle income"
+      }
+    },
+    {
+      "id": "EMU",
+      "iso2Code": "XC",
+      "name": "Euro area",
+      "incomeLevel": {
+        "id": "NA",
+        "value": "Aggregates"
+      }
+    },
+    {
+      "id": "ERI",
+      "iso2Code": "ER",
+      "name": "Eritrea",
+      "incomeLevel": {
+        "id": "LIC",
+        "value": "Low income"
+      }
+    },
+    {
+      "id": "ESP",
+      "iso2Code": "ES",
+      "name": "Spain",
+      "incomeLevel": {
+        "id": "HIC",
+        "value": "High income"
+      }
+    },
+    {
+      "id": "EST",
+      "iso2Code": "EE",
+      "name": "Estonia",
+      "incomeLevel": {
+        "id": "HIC",
+        "value": "High income"
+      }
+    },
+    {
+      "id": "ETH",
+      "iso2Code": "ET",
+      "name": "Ethiopia",
+      "incomeLevel": {
+        "id": "LIC",
+        "value": "Low income"
+      }
+    },
+    {
+      "id": "EUU",
+      "iso2Code": "EU",
+      "name": "European Union",
+      "incomeLevel": {
+        "id": "NA",
+        "value": "Aggregates"
+      }
+    },
+    {
+      "id": "FCV",
+      "iso2Code": "F2",
+      "name": "Fragility, Conflict, and Violence (FCV) situations",
+      "incomeLevel": {
+        "id": "NA",
+        "value": "Aggregates"
+      }
+    },
+    {
+      "id": "FIN",
+      "iso2Code": "FI",
+      "name": "Finland",
+      "incomeLevel": {
+        "id": "HIC",
+        "value": "High income"
+      }
+    },
+    {
+      "id": "FJI",
+      "iso2Code": "FJ",
+      "name": "Fiji",
+      "incomeLevel": {
+        "id": "UMC",
+        "value": "Upper middle income"
+      }
+    },
+    {
+      "id": "FRA",
+      "iso2Code": "FR",
+      "name": "France",
+      "incomeLevel": {
+        "id": "HIC",
+        "value": "High income"
+      }
+    },
+    {
+      "id": "FRO",
+      "iso2Code": "FO",
+      "name": "Faroe Islands",
+      "incomeLevel": {
+        "id": "HIC",
+        "value": "High income"
+      }
+    },
+    {
+      "id": "FSM",
+      "iso2Code": "FM",
+      "name": "Micronesia, Fed. Sts.",
+      "incomeLevel": {
+        "id": "UMC",
+        "value": "Upper middle income"
+      }
+    },
+    {
+      "id": "FXS",
+      "iso2Code": "6F",
+      "name": "IDA countries classified as fragile situations, excluding Sub-Saharan Africa",
+      "incomeLevel": {
+        "id": "NA",
+        "value": "Aggregates"
+      }
+    },
+    {
+      "id": "GAB",
+      "iso2Code": "GA",
+      "name": "Gabon",
+      "incomeLevel": {
+        "id": "UMC",
+        "value": "Upper middle income"
+      }
+    },
+    {
+      "id": "GBR",
+      "iso2Code": "GB",
+      "name": "United Kingdom",
+      "incomeLevel": {
+        "id": "HIC",
+        "value": "High income"
+      }
+    },
+    {
+      "id": "GEO",
+      "iso2Code": "GE",
+      "name": "Georgia",
+      "incomeLevel": {
+        "id": "UMC",
+        "value": "Upper middle income"
+      }
+    },
+    {
+      "id": "GHA",
+      "iso2Code": "GH",
+      "name": "Ghana",
+      "incomeLevel": {
+        "id": "LMC",
+        "value": "Lower middle income"
+      }
+    },
+    {
+      "id": "GIB",
+      "iso2Code": "GI",
+      "name": "Gibraltar",
+      "incomeLevel": {
+        "id": "HIC",
+        "value": "High income"
+      }
+    },
+    {
+      "id": "GIN",
+      "iso2Code": "GN",
+      "name": "Guinea",
+      "incomeLevel": {
+        "id": "LMC",
+        "value": "Lower middle income"
+      }
+    },
+    {
+      "id": "GMB",
+      "iso2Code": "GM",
+      "name": "Gambia, The",
+      "incomeLevel": {
+        "id": "LIC",
+        "value": "Low income"
+      }
+    },
+    {
+      "id": "GNB",
+      "iso2Code": "GW",
+      "name": "Guinea-Bissau",
+      "incomeLevel": {
+        "id": "LIC",
+        "value": "Low income"
+      }
+    },
+    {
+      "id": "GNQ",
+      "iso2Code": "GQ",
+      "name": "Equatorial Guinea",
+      "incomeLevel": {
+        "id": "UMC",
+        "value": "Upper middle income"
+      }
+    },
+    {
+      "id": "GRC",
+      "iso2Code": "GR",
+      "name": "Greece",
+      "incomeLevel": {
+        "id": "HIC",
+        "value": "High income"
+      }
+    },
+    {
+      "id": "GRD",
+      "iso2Code": "GD",
+      "name": "Grenada",
+      "incomeLevel": {
+        "id": "UMC",
+        "value": "Upper middle income"
+      }
+    },
+    {
+      "id": "GRL",
+      "iso2Code": "GL",
+      "name": "Greenland",
+      "incomeLevel": {
+        "id": "HIC",
+        "value": "High income"
+      }
+    },
+    {
+      "id": "GTM",
+      "iso2Code": "GT",
+      "name": "Guatemala",
+      "incomeLevel": {
+        "id": "UMC",
+        "value": "Upper middle income"
+      }
+    },
+    {
+      "id": "GUM",
+      "iso2Code": "GU",
+      "name": "Guam",
+      "incomeLevel": {
+        "id": "HIC",
+        "value": "High income"
+      }
+    },
+    {
+      "id": "GUY",
+      "iso2Code": "GY",
+      "name": "Guyana",
+      "incomeLevel": {
+        "id": "HIC",
+        "value": "High income"
+      }
+    },
+    {
+      "id": "HIC",
+      "iso2Code": "XD",
+      "name": "High income",
+      "incomeLevel": {
+        "id": "NA",
+        "value": "Aggregates"
+      }
+    },
+    {
+      "id": "HKG",
+      "iso2Code": "HK",
+      "name": "Hong Kong SAR, China",
+      "incomeLevel": {
+        "id": "HIC",
+        "value": "High income"
+      }
+    },
+    {
+      "id": "HND",
+      "iso2Code": "HN",
+      "name": "Honduras",
+      "incomeLevel": {
+        "id": "LMC",
+        "value": "Lower middle income"
+      }
+    },
+    {
+      "id": "HPC",
+      "iso2Code": "XE",
+      "name": "Heavily indebted poor countries (HIPC)",
+      "incomeLevel": {
+        "id": "NA",
+        "value": "Aggregates"
+      }
+    },
+    {
+      "id": "HRV",
+      "iso2Code": "HR",
+      "name": "Croatia",
+      "incomeLevel": {
+        "id": "HIC",
+        "value": "High income"
+      }
+    },
+    {
+      "id": "HTI",
+      "iso2Code": "HT",
+      "name": "Haiti",
+      "incomeLevel": {
+        "id": "LMC",
+        "value": "Lower middle income"
+      }
+    },
+    {
+      "id": "HUN",
+      "iso2Code": "HU",
+      "name": "Hungary",
+      "incomeLevel": {
+        "id": "HIC",
+        "value": "High income"
+      }
+    },
+    {
+      "id": "IBB",
+      "iso2Code": "ZB",
+      "name": "IBRD, including blend",
+      "incomeLevel": {
+        "id": "NA",
+        "value": "Aggregates"
+      }
+    },
+    {
+      "id": "IBD",
+      "iso2Code": "XF",
+      "name": "IBRD only",
+      "incomeLevel": {
+        "id": "NA",
+        "value": "Aggregates"
+      }
+    },
+    {
+      "id": "IBT",
+      "iso2Code": "ZT",
+      "name": "IDA & IBRD total",
+      "incomeLevel": {
+        "id": "NA",
+        "value": "Aggregates"
+      }
+    },
+    {
+      "id": "IDA",
+      "iso2Code": "XG",
+      "name": "IDA total",
+      "incomeLevel": {
+        "id": "NA",
+        "value": "Aggregates"
+      }
+    },
+    {
+      "id": "IDB",
+      "iso2Code": "XH",
+      "name": "IDA blend",
+      "incomeLevel": {
+        "id": "NA",
+        "value": "Aggregates"
+      }
+    },
+    {
+      "id": "IDN",
+      "iso2Code": "ID",
+      "name": "Indonesia",
+      "incomeLevel": {
+        "id": "UMC",
+        "value": "Upper middle income"
+      }
+    },
+    {
+      "id": "IDX",
+      "iso2Code": "XI",
+      "name": "IDA only",
+      "incomeLevel": {
+        "id": "NA",
+        "value": "Aggregates"
+      }
+    },
+    {
+      "id": "IMN",
+      "iso2Code": "IM",
+      "name": "Isle of Man",
+      "incomeLevel": {
+        "id": "HIC",
+        "value": "High income"
+      }
+    },
+    {
+      "id": "IND",
+      "iso2Code": "IN",
+      "name": "India",
+      "incomeLevel": {
+        "id": "LMC",
+        "value": "Lower middle income"
+      }
+    },
+    {
+      "id": "INX",
+      "iso2Code": "XY",
+      "name": "Not classified",
+      "incomeLevel": {
+        "id": "NA",
+        "value": "Aggregates"
+      }
+    },
+    {
+      "id": "IRL",
+      "iso2Code": "IE",
+      "name": "Ireland",
+      "incomeLevel": {
+        "id": "HIC",
+        "value": "High income"
+      }
+    },
+    {
+      "id": "IRN",
+      "iso2Code": "IR",
+      "name": "Iran, Islamic Rep.",
+      "incomeLevel": {
+        "id": "UMC",
+        "value": "Upper middle income"
+      }
+    },
+    {
+      "id": "IRQ",
+      "iso2Code": "IQ",
+      "name": "Iraq",
+      "incomeLevel": {
+        "id": "UMC",
+        "value": "Upper middle income"
+      }
+    },
+    {
+      "id": "ISL",
+      "iso2Code": "IS",
+      "name": "Iceland",
+      "incomeLevel": {
+        "id": "HIC",
+        "value": "High income"
+      }
+    },
+    {
+      "id": "ISR",
+      "iso2Code": "IL",
+      "name": "Israel",
+      "incomeLevel": {
+        "id": "HIC",
+        "value": "High income"
+      }
+    },
+    {
+      "id": "ITA",
+      "iso2Code": "IT",
+      "name": "Italy",
+      "incomeLevel": {
+        "id": "HIC",
+        "value": "High income"
+      }
+    },
+    {
+      "id": "JAM",
+      "iso2Code": "JM",
+      "name": "Jamaica",
+      "incomeLevel": {
+        "id": "UMC",
+        "value": "Upper middle income"
+      }
+    },
+    {
+      "id": "JOR",
+      "iso2Code": "JO",
+      "name": "Jordan",
+      "incomeLevel": {
+        "id": "UMC",
+        "value": "Upper middle income"
+      }
+    },
+    {
+      "id": "JPN",
+      "iso2Code": "JP",
+      "name": "Japan",
+      "incomeLevel": {
+        "id": "HIC",
+        "value": "High income"
+      }
+    },
+    {
+      "id": "KAZ",
+      "iso2Code": "KZ",
+      "name": "Kazakhstan",
+      "incomeLevel": {
+        "id": "UMC",
+        "value": "Upper middle income"
+      }
+    },
+    {
+      "id": "KEN",
+      "iso2Code": "KE",
+      "name": "Kenya",
+      "incomeLevel": {
+        "id": "LMC",
+        "value": "Lower middle income"
+      }
+    },
+    {
+      "id": "KGZ",
+      "iso2Code": "KG",
+      "name": "Kyrgyz Republic",
+      "incomeLevel": {
+        "id": "LMC",
+        "value": "Lower middle income"
+      }
+    },
+    {
+      "id": "KHM",
+      "iso2Code": "KH",
+      "name": "Cambodia",
+      "incomeLevel": {
+        "id": "LMC",
+        "value": "Lower middle income"
+      }
+    },
+    {
+      "id": "KIR",
+      "iso2Code": "KI",
+      "name": "Kiribati",
+      "incomeLevel": {
+        "id": "LMC",
+        "value": "Lower middle income"
+      }
+    },
+    {
+      "id": "KNA",
+      "iso2Code": "KN",
+      "name": "St. Kitts and Nevis",
+      "incomeLevel": {
+        "id": "HIC",
+        "value": "High income"
+      }
+    },
+    {
+      "id": "KOR",
+      "iso2Code": "KR",
+      "name": "Korea, Rep.",
+      "incomeLevel": {
+        "id": "HIC",
+        "value": "High income"
+      }
+    },
+    {
+      "id": "KWT",
+      "iso2Code": "KW",
+      "name": "Kuwait",
+      "incomeLevel": {
+        "id": "HIC",
+        "value": "High income"
+      }
+    },
+    {
+      "id": "LAC",
+      "iso2Code": "XJ",
+      "name": "Latin America & Caribbean (excluding high income)",
+      "incomeLevel": {
+        "id": "NA",
+        "value": "Aggregates"
+      }
+    },
+    {
+      "id": "LAO",
+      "iso2Code": "LA",
+      "name": "Lao PDR",
+      "incomeLevel": {
+        "id": "LMC",
+        "value": "Lower middle income"
+      }
+    },
+    {
+      "id": "LBN",
+      "iso2Code": "LB",
+      "name": "Lebanon",
+      "incomeLevel": {
+        "id": "LMC",
+        "value": "Lower middle income"
+      }
+    },
+    {
+      "id": "LBR",
+      "iso2Code": "LR",
+      "name": "Liberia",
+      "incomeLevel": {
+        "id": "LIC",
+        "value": "Low income"
+      }
+    },
+    {
+      "id": "LBY",
+      "iso2Code": "LY",
+      "name": "Libya",
+      "incomeLevel": {
+        "id": "UMC",
+        "value": "Upper middle income"
+      }
+    },
+    {
+      "id": "LCA",
+      "iso2Code": "LC",
+      "name": "St. Lucia",
+      "incomeLevel": {
+        "id": "UMC",
+        "value": "Upper middle income"
+      }
+    },
+    {
+      "id": "LCN",
+      "iso2Code": "ZJ",
+      "name": "Latin America & Caribbean ",
+      "incomeLevel": {
+        "id": "NA",
+        "value": "Aggregates"
+      }
+    },
+    {
+      "id": "LDC",
+      "iso2Code": "XL",
+      "name": "Least developed countries: UN classification",
+      "incomeLevel": {
+        "id": "NA",
+        "value": "Aggregates"
+      }
+    },
+    {
+      "id": "LIC",
+      "iso2Code": "XM",
+      "name": "Low income",
+      "incomeLevel": {
+        "id": "NA",
+        "value": "Aggregates"
+      }
+    },
+    {
+      "id": "LIE",
+      "iso2Code": "LI",
+      "name": "Liechtenstein",
+      "incomeLevel": {
+        "id": "HIC",
+        "value": "High income"
+      }
+    },
+    {
+      "id": "LKA",
+      "iso2Code": "LK",
+      "name": "Sri Lanka",
+      "incomeLevel": {
+        "id": "UMC",
+        "value": "Upper middle income"
+      }
+    },
+    {
+      "id": "LMC",
+      "iso2Code": "XN",
+      "name": "Lower middle income",
+      "incomeLevel": {
+        "id": "NA",
+        "value": "Aggregates"
+      }
+    },
+    {
+      "id": "LMY",
+      "iso2Code": "XO",
+      "name": "Low & middle income",
+      "incomeLevel": {
+        "id": "NA",
+        "value": "Aggregates"
+      }
+    },
+    {
+      "id": "LSO",
+      "iso2Code": "LS",
+      "name": "Lesotho",
+      "incomeLevel": {
+        "id": "LMC",
+        "value": "Lower middle income"
+      }
+    },
+    {
+      "id": "LTE",
+      "iso2Code": "V3",
+      "name": "Late-demographic dividend",
+      "incomeLevel": {
+        "id": "NA",
+        "value": "Aggregates"
+      }
+    },
+    {
+      "id": "LTU",
+      "iso2Code": "LT",
+      "name": "Lithuania",
+      "incomeLevel": {
+        "id": "HIC",
+        "value": "High income"
+      }
+    },
+    {
+      "id": "LUX",
+      "iso2Code": "LU",
+      "name": "Luxembourg",
+      "incomeLevel": {
+        "id": "HIC",
+        "value": "High income"
+      }
+    },
+    {
+      "id": "LVA",
+      "iso2Code": "LV",
+      "name": "Latvia",
+      "incomeLevel": {
+        "id": "HIC",
+        "value": "High income"
+      }
+    },
+    {
+      "id": "MAC",
+      "iso2Code": "MO",
+      "name": "Macao SAR, China",
+      "incomeLevel": {
+        "id": "HIC",
+        "value": "High income"
+      }
+    },
+    {
+      "id": "MAF",
+      "iso2Code": "MF",
+      "name": "St. Martin (French part)",
+      "incomeLevel": {
+        "id": "HIC",
+        "value": "High income"
+      }
+    },
+    {
+      "id": "MAR",
+      "iso2Code": "MA",
+      "name": "Morocco",
+      "incomeLevel": {
+        "id": "LMC",
+        "value": "Lower middle income"
+      }
+    },
+    {
+      "id": "MCO",
+      "iso2Code": "MC",
+      "name": "Monaco",
+      "incomeLevel": {
+        "id": "HIC",
+        "value": "High income"
+      }
+    },
+    {
+      "id": "MDA",
+      "iso2Code": "MD",
+      "name": "Moldova",
+      "incomeLevel": {
+        "id": "UMC",
+        "value": "Upper middle income"
+      }
+    },
+    {
+      "id": "MDE",
+      "iso2Code": "M1",
+      "name": "Middle East (developing only)",
+      "incomeLevel": {
+        "id": "NA",
+        "value": "Aggregates"
+      }
+    },
+    {
+      "id": "MDG",
+      "iso2Code": "MG",
+      "name": "Madagascar",
+      "incomeLevel": {
+        "id": "LIC",
+        "value": "Low income"
+      }
+    },
+    {
+      "id": "MDV",
+      "iso2Code": "MV",
+      "name": "Maldives",
+      "incomeLevel": {
+        "id": "UMC",
+        "value": "Upper middle income"
+      }
+    },
+    {
+      "id": "MEA",
+      "iso2Code": "ZQ",
+      "name": "Middle East, North Africa, Afghanistan & Pakistan",
+      "incomeLevel": {
+        "id": "NA",
+        "value": "Aggregates"
+      }
+    },
+    {
+      "id": "MEX",
+      "iso2Code": "MX",
+      "name": "Mexico",
+      "incomeLevel": {
+        "id": "UMC",
+        "value": "Upper middle income"
+      }
+    },
+    {
+      "id": "MHL",
+      "iso2Code": "MH",
+      "name": "Marshall Islands",
+      "incomeLevel": {
+        "id": "UMC",
+        "value": "Upper middle income"
+      }
+    },
+    {
+      "id": "MIC",
+      "iso2Code": "XP",
+      "name": "Middle income",
+      "incomeLevel": {
+        "id": "NA",
+        "value": "Aggregates"
+      }
+    },
+    {
+      "id": "MKD",
+      "iso2Code": "MK",
+      "name": "North Macedonia",
+      "incomeLevel": {
+        "id": "UMC",
+        "value": "Upper middle income"
+      }
+    },
+    {
+      "id": "MLI",
+      "iso2Code": "ML",
+      "name": "Mali",
+      "incomeLevel": {
+        "id": "LIC",
+        "value": "Low income"
+      }
+    },
+    {
+      "id": "MLT",
+      "iso2Code": "MT",
+      "name": "Malta",
+      "incomeLevel": {
+        "id": "HIC",
+        "value": "High income"
+      }
+    },
+    {
+      "id": "MMR",
+      "iso2Code": "MM",
+      "name": "Myanmar",
+      "incomeLevel": {
+        "id": "LMC",
+        "value": "Lower middle income"
+      }
+    },
+    {
+      "id": "MNA",
+      "iso2Code": "XQ",
+      "name": "Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",
+      "incomeLevel": {
+        "id": "NA",
+        "value": "Aggregates"
+      }
+    },
+    {
+      "id": "MNE",
+      "iso2Code": "ME",
+      "name": "Montenegro",
+      "incomeLevel": {
+        "id": "UMC",
+        "value": "Upper middle income"
+      }
+    },
+    {
+      "id": "MNG",
+      "iso2Code": "MN",
+      "name": "Mongolia",
+      "incomeLevel": {
+        "id": "UMC",
+        "value": "Upper middle income"
+      }
+    },
+    {
+      "id": "MNP",
+      "iso2Code": "MP",
+      "name": "Northern Mariana Islands",
+      "incomeLevel": {
+        "id": "HIC",
+        "value": "High income"
+      }
+    },
+    {
+      "id": "MOZ",
+      "iso2Code": "MZ",
+      "name": "Mozambique",
+      "incomeLevel": {
+        "id": "LIC",
+        "value": "Low income"
+      }
+    },
+    {
+      "id": "MRT",
+      "iso2Code": "MR",
+      "name": "Mauritania",
+      "incomeLevel": {
+        "id": "LMC",
+        "value": "Lower middle income"
+      }
+    },
+    {
+      "id": "MUS",
+      "iso2Code": "MU",
+      "name": "Mauritius",
+      "incomeLevel": {
+        "id": "UMC",
+        "value": "Upper middle income"
+      }
+    },
+    {
+      "id": "MWI",
+      "iso2Code": "MW",
+      "name": "Malawi",
+      "incomeLevel": {
+        "id": "LIC",
+        "value": "Low income"
+      }
+    },
+    {
+      "id": "MYS",
+      "iso2Code": "MY",
+      "name": "Malaysia",
+      "incomeLevel": {
+        "id": "UMC",
+        "value": "Upper middle income"
+      }
+    },
+    {
+      "id": "NAC",
+      "iso2Code": "XU",
+      "name": "North America",
+      "incomeLevel": {
+        "id": "NA",
+        "value": "Aggregates"
+      }
+    },
+    {
+      "id": "NAF",
+      "iso2Code": "M2",
+      "name": "North Africa",
+      "incomeLevel": {
+        "id": "NA",
+        "value": "Aggregates"
+      }
+    },
+    {
+      "id": "NAM",
+      "iso2Code": "NA",
+      "name": "Namibia",
+      "incomeLevel": {
+        "id": "LMC",
+        "value": "Lower middle income"
+      }
+    },
+    {
+      "id": "NCL",
+      "iso2Code": "NC",
+      "name": "New Caledonia",
+      "incomeLevel": {
+        "id": "HIC",
+        "value": "High income"
+      }
+    },
+    {
+      "id": "NER",
+      "iso2Code": "NE",
+      "name": "Niger",
+      "incomeLevel": {
+        "id": "LIC",
+        "value": "Low income"
+      }
+    },
+    {
+      "id": "NGA",
+      "iso2Code": "NG",
+      "name": "Nigeria",
+      "incomeLevel": {
+        "id": "LMC",
+        "value": "Lower middle income"
+      }
+    },
+    {
+      "id": "NIC",
+      "iso2Code": "NI",
+      "name": "Nicaragua",
+      "incomeLevel": {
+        "id": "LMC",
+        "value": "Lower middle income"
+      }
+    },
+    {
+      "id": "NLD",
+      "iso2Code": "NL",
+      "name": "Netherlands",
+      "incomeLevel": {
+        "id": "HIC",
+        "value": "High income"
+      }
+    },
+    {
+      "id": "NOR",
+      "iso2Code": "NO",
+      "name": "Norway",
+      "incomeLevel": {
+        "id": "HIC",
+        "value": "High income"
+      }
+    },
+    {
+      "id": "NPL",
+      "iso2Code": "NP",
+      "name": "Nepal",
+      "incomeLevel": {
+        "id": "LMC",
+        "value": "Lower middle income"
+      }
+    },
+    {
+      "id": "NRS",
+      "iso2Code": "6X",
+      "name": "Non-resource rich Sub-Saharan Africa countries",
+      "incomeLevel": {
+        "id": "NA",
+        "value": "Aggregates"
+      }
+    },
+    {
+      "id": "NRU",
+      "iso2Code": "NR",
+      "name": "Naoero",
+      "incomeLevel": {
+        "id": "HIC",
+        "value": "High income"
+      }
+    },
+    {
+      "id": "NXS",
+      "iso2Code": "6N",
+      "name": "IDA countries not classified as fragile situations, excluding Sub-Saharan Africa",
+      "incomeLevel": {
+        "id": "NA",
+        "value": "Aggregates"
+      }
+    },
+    {
+      "id": "NZL",
+      "iso2Code": "NZ",
+      "name": "New Zealand",
+      "incomeLevel": {
+        "id": "HIC",
+        "value": "High income"
+      }
+    },
+    {
+      "id": "OED",
+      "iso2Code": "OE",
+      "name": "OECD members",
+      "incomeLevel": {
+        "id": "NA",
+        "value": "Aggregates"
+      }
+    },
+    {
+      "id": "OMN",
+      "iso2Code": "OM",
+      "name": "Oman",
+      "incomeLevel": {
+        "id": "HIC",
+        "value": "High income"
+      }
+    },
+    {
+      "id": "OSS",
+      "iso2Code": "S4",
+      "name": "Other small states",
+      "incomeLevel": {
+        "id": "NA",
+        "value": "Aggregates"
+      }
+    },
+    {
+      "id": "PAK",
+      "iso2Code": "PK",
+      "name": "Pakistan",
+      "incomeLevel": {
+        "id": "LMC",
+        "value": "Lower middle income"
+      }
+    },
+    {
+      "id": "PAN",
+      "iso2Code": "PA",
+      "name": "Panama",
+      "incomeLevel": {
+        "id": "HIC",
+        "value": "High income"
+      }
+    },
+    {
+      "id": "PER",
+      "iso2Code": "PE",
+      "name": "Peru",
+      "incomeLevel": {
+        "id": "UMC",
+        "value": "Upper middle income"
+      }
+    },
+    {
+      "id": "PHL",
+      "iso2Code": "PH",
+      "name": "Philippines",
+      "incomeLevel": {
+        "id": "UMC",
+        "value": "Upper middle income"
+      }
+    },
+    {
+      "id": "PLW",
+      "iso2Code": "PW",
+      "name": "Palau",
+      "incomeLevel": {
+        "id": "HIC",
+        "value": "High income"
+      }
+    },
+    {
+      "id": "PNG",
+      "iso2Code": "PG",
+      "name": "Papua New Guinea",
+      "incomeLevel": {
+        "id": "LMC",
+        "value": "Lower middle income"
+      }
+    },
+    {
+      "id": "POL",
+      "iso2Code": "PL",
+      "name": "Poland",
+      "incomeLevel": {
+        "id": "HIC",
+        "value": "High income"
+      }
+    },
+    {
+      "id": "PRE",
+      "iso2Code": "V1",
+      "name": "Pre-demographic dividend",
+      "incomeLevel": {
+        "id": "NA",
+        "value": "Aggregates"
+      }
+    },
+    {
+      "id": "PRI",
+      "iso2Code": "PR",
+      "name": "Puerto Rico (US)",
+      "incomeLevel": {
+        "id": "HIC",
+        "value": "High income"
+      }
+    },
+    {
+      "id": "PRK",
+      "iso2Code": "KP",
+      "name": "Korea, Dem. People's Rep.",
+      "incomeLevel": {
+        "id": "LIC",
+        "value": "Low income"
+      }
+    },
+    {
+      "id": "PRT",
+      "iso2Code": "PT",
+      "name": "Portugal",
+      "incomeLevel": {
+        "id": "HIC",
+        "value": "High income"
+      }
+    },
+    {
+      "id": "PRY",
+      "iso2Code": "PY",
+      "name": "Paraguay",
+      "incomeLevel": {
+        "id": "UMC",
+        "value": "Upper middle income"
+      }
+    },
+    {
+      "id": "PSE",
+      "iso2Code": "PS",
+      "name": "West Bank and Gaza",
+      "incomeLevel": {
+        "id": "LMC",
+        "value": "Lower middle income"
+      }
+    },
+    {
+      "id": "PSS",
+      "iso2Code": "S2",
+      "name": "Pacific island small states",
+      "incomeLevel": {
+        "id": "NA",
+        "value": "Aggregates"
+      }
+    },
+    {
+      "id": "PST",
+      "iso2Code": "V4",
+      "name": "Post-demographic dividend",
+      "incomeLevel": {
+        "id": "NA",
+        "value": "Aggregates"
+      }
+    },
+    {
+      "id": "PYF",
+      "iso2Code": "PF",
+      "name": "French Polynesia",
+      "incomeLevel": {
+        "id": "HIC",
+        "value": "High income"
+      }
+    },
+    {
+      "id": "QAT",
+      "iso2Code": "QA",
+      "name": "Qatar",
+      "incomeLevel": {
+        "id": "HIC",
+        "value": "High income"
+      }
+    },
+    {
+      "id": "ROU",
+      "iso2Code": "RO",
+      "name": "Romania",
+      "incomeLevel": {
+        "id": "HIC",
+        "value": "High income"
+      }
+    },
+    {
+      "id": "RRS",
+      "iso2Code": "R6",
+      "name": "Resource rich Sub-Saharan Africa countries",
+      "incomeLevel": {
+        "id": "NA",
+        "value": "Aggregates"
+      }
+    },
+    {
+      "id": "RUS",
+      "iso2Code": "RU",
+      "name": "Russian Federation",
+      "incomeLevel": {
+        "id": "HIC",
+        "value": "High income"
+      }
+    },
+    {
+      "id": "RWA",
+      "iso2Code": "RW",
+      "name": "Rwanda",
+      "incomeLevel": {
+        "id": "LIC",
+        "value": "Low income"
+      }
+    },
+    {
+      "id": "SAS",
+      "iso2Code": "8S",
+      "name": "South Asia",
+      "incomeLevel": {
+        "id": "NA",
+        "value": "Aggregates"
+      }
+    },
+    {
+      "id": "SAU",
+      "iso2Code": "SA",
+      "name": "Saudi Arabia",
+      "incomeLevel": {
+        "id": "HIC",
+        "value": "High income"
+      }
+    },
+    {
+      "id": "SDN",
+      "iso2Code": "SD",
+      "name": "Sudan",
+      "incomeLevel": {
+        "id": "LIC",
+        "value": "Low income"
+      }
+    },
+    {
+      "id": "SEN",
+      "iso2Code": "SN",
+      "name": "Senegal",
+      "incomeLevel": {
+        "id": "LMC",
+        "value": "Lower middle income"
+      }
+    },
+    {
+      "id": "SGP",
+      "iso2Code": "SG",
+      "name": "Singapore",
+      "incomeLevel": {
+        "id": "HIC",
+        "value": "High income"
+      }
+    },
+    {
+      "id": "SLB",
+      "iso2Code": "SB",
+      "name": "Solomon Islands",
+      "incomeLevel": {
+        "id": "LMC",
+        "value": "Lower middle income"
+      }
+    },
+    {
+      "id": "SLE",
+      "iso2Code": "SL",
+      "name": "Sierra Leone",
+      "incomeLevel": {
+        "id": "LIC",
+        "value": "Low income"
+      }
+    },
+    {
+      "id": "SLV",
+      "iso2Code": "SV",
+      "name": "El Salvador",
+      "incomeLevel": {
+        "id": "UMC",
+        "value": "Upper middle income"
+      }
+    },
+    {
+      "id": "SMR",
+      "iso2Code": "SM",
+      "name": "San Marino",
+      "incomeLevel": {
+        "id": "HIC",
+        "value": "High income"
+      }
+    },
+    {
+      "id": "SOM",
+      "iso2Code": "SO",
+      "name": "Somalia, Fed. Rep.",
+      "incomeLevel": {
+        "id": "LIC",
+        "value": "Low income"
+      }
+    },
+    {
+      "id": "SRB",
+      "iso2Code": "RS",
+      "name": "Serbia",
+      "incomeLevel": {
+        "id": "UMC",
+        "value": "Upper middle income"
+      }
+    },
+    {
+      "id": "SSA",
+      "iso2Code": "ZF",
+      "name": "Sub-Saharan Africa (excluding high income)",
+      "incomeLevel": {
+        "id": "NA",
+        "value": "Aggregates"
+      }
+    },
+    {
+      "id": "SSD",
+      "iso2Code": "SS",
+      "name": "South Sudan",
+      "incomeLevel": {
+        "id": "LIC",
+        "value": "Low income"
+      }
+    },
+    {
+      "id": "SSF",
+      "iso2Code": "ZG",
+      "name": "Sub-Saharan Africa ",
+      "incomeLevel": {
+        "id": "NA",
+        "value": "Aggregates"
+      }
+    },
+    {
+      "id": "SST",
+      "iso2Code": "S1",
+      "name": "Small states",
+      "incomeLevel": {
+        "id": "NA",
+        "value": "Aggregates"
+      }
+    },
+    {
+      "id": "STP",
+      "iso2Code": "ST",
+      "name": "Sao Tome and Principe",
+      "incomeLevel": {
+        "id": "LMC",
+        "value": "Lower middle income"
+      }
+    },
+    {
+      "id": "SUR",
+      "iso2Code": "SR",
+      "name": "Suriname",
+      "incomeLevel": {
+        "id": "UMC",
+        "value": "Upper middle income"
+      }
+    },
+    {
+      "id": "SVK",
+      "iso2Code": "SK",
+      "name": "Slovak Republic",
+      "incomeLevel": {
+        "id": "HIC",
+        "value": "High income"
+      }
+    },
+    {
+      "id": "SVN",
+      "iso2Code": "SI",
+      "name": "Slovenia",
+      "incomeLevel": {
+        "id": "HIC",
+        "value": "High income"
+      }
+    },
+    {
+      "id": "SWE",
+      "iso2Code": "SE",
+      "name": "Sweden",
+      "incomeLevel": {
+        "id": "HIC",
+        "value": "High income"
+      }
+    },
+    {
+      "id": "SWZ",
+      "iso2Code": "SZ",
+      "name": "Eswatini",
+      "incomeLevel": {
+        "id": "LMC",
+        "value": "Lower middle income"
+      }
+    },
+    {
+      "id": "SXM",
+      "iso2Code": "SX",
+      "name": "Sint Maarten (Dutch part)",
+      "incomeLevel": {
+        "id": "HIC",
+        "value": "High income"
+      }
+    },
+    {
+      "id": "SXZ",
+      "iso2Code": "A4",
+      "name": "Sub-Saharan Africa excluding South Africa",
+      "incomeLevel": {
+        "id": "NA",
+        "value": "Aggregates"
+      }
+    },
+    {
+      "id": "SYC",
+      "iso2Code": "SC",
+      "name": "Seychelles",
+      "incomeLevel": {
+        "id": "HIC",
+        "value": "High income"
+      }
+    },
+    {
+      "id": "SYR",
+      "iso2Code": "SY",
+      "name": "Syrian Arab Republic",
+      "incomeLevel": {
+        "id": "LIC",
+        "value": "Low income"
+      }
+    },
+    {
+      "id": "TCA",
+      "iso2Code": "TC",
+      "name": "Turks and Caicos Islands",
+      "incomeLevel": {
+        "id": "HIC",
+        "value": "High income"
+      }
+    },
+    {
+      "id": "TCD",
+      "iso2Code": "TD",
+      "name": "Chad",
+      "incomeLevel": {
+        "id": "LIC",
+        "value": "Low income"
+      }
+    },
+    {
+      "id": "TEA",
+      "iso2Code": "T4",
+      "name": "East Asia & Pacific (IDA & IBRD countries)",
+      "incomeLevel": {
+        "id": "NA",
+        "value": "Aggregates"
+      }
+    },
+    {
+      "id": "TEC",
+      "iso2Code": "T7",
+      "name": "Europe & Central Asia (IDA & IBRD countries)",
+      "incomeLevel": {
+        "id": "NA",
+        "value": "Aggregates"
+      }
+    },
+    {
+      "id": "TGO",
+      "iso2Code": "TG",
+      "name": "Togo",
+      "incomeLevel": {
+        "id": "LMC",
+        "value": "Lower middle income"
+      }
+    },
+    {
+      "id": "THA",
+      "iso2Code": "TH",
+      "name": "Thailand",
+      "incomeLevel": {
+        "id": "UMC",
+        "value": "Upper middle income"
+      }
+    },
+    {
+      "id": "TJK",
+      "iso2Code": "TJ",
+      "name": "Tajikistan",
+      "incomeLevel": {
+        "id": "LMC",
+        "value": "Lower middle income"
+      }
+    },
+    {
+      "id": "TKM",
+      "iso2Code": "TM",
+      "name": "Turkmenistan",
+      "incomeLevel": {
+        "id": "UMC",
+        "value": "Upper middle income"
+      }
+    },
+    {
+      "id": "TLA",
+      "iso2Code": "T2",
+      "name": "Latin America & the Caribbean (IDA & IBRD countries)",
+      "incomeLevel": {
+        "id": "NA",
+        "value": "Aggregates"
+      }
+    },
+    {
+      "id": "TLS",
+      "iso2Code": "TL",
+      "name": "Timor-Leste",
+      "incomeLevel": {
+        "id": "LMC",
+        "value": "Lower middle income"
+      }
+    },
+    {
+      "id": "TMN",
+      "iso2Code": "T3",
+      "name": "Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",
+      "incomeLevel": {
+        "id": "NA",
+        "value": "Aggregates"
+      }
+    },
+    {
+      "id": "TON",
+      "iso2Code": "TO",
+      "name": "Tonga",
+      "incomeLevel": {
+        "id": "UMC",
+        "value": "Upper middle income"
+      }
+    },
+    {
+      "id": "TSA",
+      "iso2Code": "T5",
+      "name": "South Asia (IDA & IBRD)",
+      "incomeLevel": {
+        "id": "NA",
+        "value": "Aggregates"
+      }
+    },
+    {
+      "id": "TSS",
+      "iso2Code": "T6",
+      "name": "Sub-Saharan Africa (IDA & IBRD countries)",
+      "incomeLevel": {
+        "id": "NA",
+        "value": "Aggregates"
+      }
+    },
+    {
+      "id": "TTO",
+      "iso2Code": "TT",
+      "name": "Trinidad and Tobago",
+      "incomeLevel": {
+        "id": "HIC",
+        "value": "High income"
+      }
+    },
+    {
+      "id": "TUN",
+      "iso2Code": "TN",
+      "name": "Tunisia",
+      "incomeLevel": {
+        "id": "LMC",
+        "value": "Lower middle income"
+      }
+    },
+    {
+      "id": "TUR",
+      "iso2Code": "TR",
+      "name": "Turkiye",
+      "incomeLevel": {
+        "id": "UMC",
+        "value": "Upper middle income"
+      }
+    },
+    {
+      "id": "TUV",
+      "iso2Code": "TV",
+      "name": "Tuvalu",
+      "incomeLevel": {
+        "id": "UMC",
+        "value": "Upper middle income"
+      }
+    },
+    {
+      "id": "TZA",
+      "iso2Code": "TZ",
+      "name": "Tanzania",
+      "incomeLevel": {
+        "id": "LMC",
+        "value": "Lower middle income"
+      }
+    },
+    {
+      "id": "UGA",
+      "iso2Code": "UG",
+      "name": "Uganda",
+      "incomeLevel": {
+        "id": "LIC",
+        "value": "Low income"
+      }
+    },
+    {
+      "id": "UKR",
+      "iso2Code": "UA",
+      "name": "Ukraine",
+      "incomeLevel": {
+        "id": "UMC",
+        "value": "Upper middle income"
+      }
+    },
+    {
+      "id": "UMC",
+      "iso2Code": "XT",
+      "name": "Upper middle income",
+      "incomeLevel": {
+        "id": "NA",
+        "value": "Aggregates"
+      }
+    },
+    {
+      "id": "URY",
+      "iso2Code": "UY",
+      "name": "Uruguay",
+      "incomeLevel": {
+        "id": "HIC",
+        "value": "High income"
+      }
+    },
+    {
+      "id": "USA",
+      "iso2Code": "US",
+      "name": "United States",
+      "incomeLevel": {
+        "id": "HIC",
+        "value": "High income"
+      }
+    },
+    {
+      "id": "UZB",
+      "iso2Code": "UZ",
+      "name": "Uzbekistan",
+      "incomeLevel": {
+        "id": "LMC",
+        "value": "Lower middle income"
+      }
+    },
+    {
+      "id": "VCT",
+      "iso2Code": "VC",
+      "name": "St. Vincent and the Grenadines",
+      "incomeLevel": {
+        "id": "UMC",
+        "value": "Upper middle income"
+      }
+    },
+    {
+      "id": "VEN",
+      "iso2Code": "VE",
+      "name": "Venezuela, RB",
+      "incomeLevel": {
+        "id": "LMC",
+        "value": "Lower middle income"
+      }
+    },
+    {
+      "id": "VGB",
+      "iso2Code": "VG",
+      "name": "British Virgin Islands",
+      "incomeLevel": {
+        "id": "HIC",
+        "value": "High income"
+      }
+    },
+    {
+      "id": "VIR",
+      "iso2Code": "VI",
+      "name": "Virgin Islands (U.S.)",
+      "incomeLevel": {
+        "id": "HIC",
+        "value": "High income"
+      }
+    },
+    {
+      "id": "VNM",
+      "iso2Code": "VN",
+      "name": "Viet Nam",
+      "incomeLevel": {
+        "id": "UMC",
+        "value": "Upper middle income"
+      }
+    },
+    {
+      "id": "VUT",
+      "iso2Code": "VU",
+      "name": "Vanuatu",
+      "incomeLevel": {
+        "id": "LMC",
+        "value": "Lower middle income"
+      }
+    },
+    {
+      "id": "WLD",
+      "iso2Code": "1W",
+      "name": "World",
+      "incomeLevel": {
+        "id": "NA",
+        "value": "Aggregates"
+      }
+    },
+    {
+      "id": "WSM",
+      "iso2Code": "WS",
+      "name": "Samoa",
+      "incomeLevel": {
+        "id": "UMC",
+        "value": "Upper middle income"
+      }
+    },
+    {
+      "id": "XKX",
+      "iso2Code": "XK",
+      "name": "Kosovo",
+      "incomeLevel": {
+        "id": "UMC",
+        "value": "Upper middle income"
+      }
+    },
+    {
+      "id": "XZN",
+      "iso2Code": "A5",
+      "name": "Sub-Saharan Africa excluding South Africa and Nigeria",
+      "incomeLevel": {
+        "id": "NA",
+        "value": "Aggregates"
+      }
+    },
+    {
+      "id": "YEM",
+      "iso2Code": "YE",
+      "name": "Yemen, Rep.",
+      "incomeLevel": {
+        "id": "LIC",
+        "value": "Low income"
+      }
+    },
+    {
+      "id": "ZAF",
+      "iso2Code": "ZA",
+      "name": "South Africa",
+      "incomeLevel": {
+        "id": "UMC",
+        "value": "Upper middle income"
+      }
+    },
+    {
+      "id": "ZMB",
+      "iso2Code": "ZM",
+      "name": "Zambia",
+      "incomeLevel": {
+        "id": "LMC",
+        "value": "Lower middle income"
+      }
+    },
+    {
+      "id": "ZWE",
+      "iso2Code": "ZW",
+      "name": "Zimbabwe",
+      "incomeLevel": {
+        "id": "LMC",
+        "value": "Lower middle income"
+      }
+    }
+  ],
+  "ppp": [
+    {
+      "countryiso3code": "AFG",
+      "date": "2024",
+      "value": 13.2320571626481
+    },
+    {
+      "countryiso3code": "ALB",
+      "date": "2025",
+      "value": 39.9805375942293
+    },
+    {
+      "countryiso3code": "DZA",
+      "date": "2025",
+      "value": 42.8460510517715
+    },
+    {
+      "countryiso3code": "AND",
+      "date": "2025",
+      "value": 0.603848577368125
+    },
+    {
+      "countryiso3code": "AGO",
+      "date": "2025",
+      "value": 322.965962233887
+    },
+    {
+      "countryiso3code": "ATG",
+      "date": "2025",
+      "value": 1.87014584555665
+    },
+    {
+      "countryiso3code": "ARG",
+      "date": "2025",
+      "value": 567.297421343424
+    },
+    {
+      "countryiso3code": "ARM",
+      "date": "2025",
+      "value": 148.11782018569
+    },
+    {
+      "countryiso3code": "ABW",
+      "date": "2024",
+      "value": 1.3358003334369
+    },
+    {
+      "countryiso3code": "AUS",
+      "date": "2025",
+      "value": 1.398943
+    },
+    {
+      "countryiso3code": "AUT",
+      "date": "2025",
+      "value": 0.725357
+    },
+    {
+      "countryiso3code": "AZE",
+      "date": "2025",
+      "value": 0.482459128195909
+    },
+    {
+      "countryiso3code": "BHS",
+      "date": "2024",
+      "value": 0.956315655509349
+    },
+    {
+      "countryiso3code": "BHR",
+      "date": "2025",
+      "value": 0.162039933977081
+    },
+    {
+      "countryiso3code": "BGD",
+      "date": "2025",
+      "value": 30.9160155190794
+    },
+    {
+      "countryiso3code": "BRB",
+      "date": "2025",
+      "value": 2.19085217304192
+    },
+    {
+      "countryiso3code": "BLR",
+      "date": "2025",
+      "value": 0.90876978092131
+    },
+    {
+      "countryiso3code": "BEL",
+      "date": "2025",
+      "value": 0.719942
+    },
+    {
+      "countryiso3code": "BLZ",
+      "date": "2025",
+      "value": 1.05113051635175
+    },
+    {
+      "countryiso3code": "BEN",
+      "date": "2025",
+      "value": 200.336598367492
+    },
+    {
+      "countryiso3code": "BMU",
+      "date": "2024",
+      "value": 1.19812062185577
+    },
+    {
+      "countryiso3code": "BTN",
+      "date": "2025",
+      "value": 19.9848946493305
+    },
+    {
+      "countryiso3code": "BOL",
+      "date": "2025",
+      "value": 2.76324583616839
+    },
+    {
+      "countryiso3code": "BIH",
+      "date": "2025",
+      "value": 0.697646964731518
+    },
+    {
+      "countryiso3code": "BWA",
+      "date": "2025",
+      "value": 5.07409138676734
+    },
+    {
+      "countryiso3code": "BRA",
+      "date": "2025",
+      "value": 2.55440835439356
+    },
+    {
+      "countryiso3code": "VGB",
+      "date": "2017",
+      "value": 1.02022969722748
+    },
+    {
+      "countryiso3code": "BRN",
+      "date": "2025",
+      "value": 0.456019597784343
+    },
+    {
+      "countryiso3code": "BGR",
+      "date": "2025",
+      "value": 0.405704596599949
+    },
+    {
+      "countryiso3code": "BFA",
+      "date": "2025",
+      "value": 217.410761840348
+    },
+    {
+      "countryiso3code": "BDI",
+      "date": "2025",
+      "value": 999.612019047394
+    },
+    {
+      "countryiso3code": "CPV",
+      "date": "2025",
+      "value": 46.629436004152
+    },
+    {
+      "countryiso3code": "KHM",
+      "date": "2025",
+      "value": 1349.49224235827
+    },
+    {
+      "countryiso3code": "CMR",
+      "date": "2025",
+      "value": 198.309241557697
+    },
+    {
+      "countryiso3code": "CAN",
+      "date": "2025",
+      "value": 1.166683
+    },
+    {
+      "countryiso3code": "CYM",
+      "date": "2024",
+      "value": 0.94261799236714
+    },
+    {
+      "countryiso3code": "CAF",
+      "date": "2025",
+      "value": 246.31590787299
+    },
+    {
+      "countryiso3code": "TCD",
+      "date": "2025",
+      "value": 204.953276226313
+    },
+    {
+      "countryiso3code": "CHL",
+      "date": "2025",
+      "value": 453.188563
+    },
+    {
+      "countryiso3code": "CHN",
+      "date": "2025",
+      "value": 3.39768588417447
+    },
+    {
+      "countryiso3code": "COL",
+      "date": "2025",
+      "value": 1532.719303
+    },
+    {
+      "countryiso3code": "COM",
+      "date": "2025",
+      "value": 211.662236779844
+    },
+    {
+      "countryiso3code": "COD",
+      "date": "2025",
+      "value": 1124.85430376458
+    },
+    {
+      "countryiso3code": "COG",
+      "date": "2025",
+      "value": 201.890946598546
+    },
+    {
+      "countryiso3code": "CRI",
+      "date": "2025",
+      "value": 297.351768
+    },
+    {
+      "countryiso3code": "CIV",
+      "date": "2025",
+      "value": 216.221332210196
+    },
+    {
+      "countryiso3code": "HRV",
+      "date": "2025",
+      "value": 0.470813052018898
+    },
+    {
+      "countryiso3code": "CUB",
+      "date": "2011",
+      "value": 0.321938711455632
+    },
+    {
+      "countryiso3code": "CUW",
+      "date": "2024",
+      "value": 1.24831756717631
+    },
+    {
+      "countryiso3code": "CYP",
+      "date": "2025",
+      "value": 0.572620273384741
+    },
+    {
+      "countryiso3code": "CZE",
+      "date": "2025",
+      "value": 12.993503
+    },
+    {
+      "countryiso3code": "DNK",
+      "date": "2025",
+      "value": 6.124666
+    },
+    {
+      "countryiso3code": "DJI",
+      "date": "2025",
+      "value": 82.1238304290602
+    },
+    {
+      "countryiso3code": "DMA",
+      "date": "2025",
+      "value": 1.30631128267932
+    },
+    {
+      "countryiso3code": "DOM",
+      "date": "2025",
+      "value": 23.8682512750234
+    },
+    {
+      "countryiso3code": "ECU",
+      "date": "2025",
+      "value": 0.425220703426529
+    },
+    {
+      "countryiso3code": "EGY",
+      "date": "2025",
+      "value": 7.58370974796763
+    },
+    {
+      "countryiso3code": "SLV",
+      "date": "2025",
+      "value": 0.408953489712557
+    },
+    {
+      "countryiso3code": "GNQ",
+      "date": "2025",
+      "value": 238.615174467719
+    },
+    {
+      "countryiso3code": "ERI",
+      "date": "2021",
+      "value": 4.93847894668579
+    },
+    {
+      "countryiso3code": "EST",
+      "date": "2025",
+      "value": 0.584555
+    },
+    {
+      "countryiso3code": "SWZ",
+      "date": "2025",
+      "value": 5.86563643135325
+    },
+    {
+      "countryiso3code": "ETH",
+      "date": "2025",
+      "value": 30.7650224136466
+    },
+    {
+      "countryiso3code": "FRO",
+      "date": "2024",
+      "value": 6.22980312304618
+    },
+    {
+      "countryiso3code": "FJI",
+      "date": "2025",
+      "value": 0.934666867351328
+    },
+    {
+      "countryiso3code": "FIN",
+      "date": "2025",
+      "value": 0.754195
+    },
+    {
+      "countryiso3code": "FRA",
+      "date": "2025",
+      "value": 0.677618
+    },
+    {
+      "countryiso3code": "GAB",
+      "date": "2025",
+      "value": 216.420044727798
+    },
+    {
+      "countryiso3code": "GMB",
+      "date": "2025",
+      "value": 17.7935316169312
+    },
+    {
+      "countryiso3code": "GEO",
+      "date": "2025",
+      "value": 0.903514180711349
+    },
+    {
+      "countryiso3code": "DEU",
+      "date": "2025",
+      "value": 0.709983
+    },
+    {
+      "countryiso3code": "GHA",
+      "date": "2025",
+      "value": 4.75008975177416
+    },
+    {
+      "countryiso3code": "GRC",
+      "date": "2025",
+      "value": 0.526872
+    },
+    {
+      "countryiso3code": "GRL",
+      "date": "2023",
+      "value": 5.10788380262313
+    },
+    {
+      "countryiso3code": "GRD",
+      "date": "2025",
+      "value": 1.53137011170231
+    },
+    {
+      "countryiso3code": "GTM",
+      "date": "2025",
+      "value": 3.33451157924276
+    },
+    {
+      "countryiso3code": "GIN",
+      "date": "2025",
+      "value": 3286.09262410062
+    },
+    {
+      "countryiso3code": "GNB",
+      "date": "2025",
+      "value": 198.582744438309
+    },
+    {
+      "countryiso3code": "GUY",
+      "date": "2025",
+      "value": 69.0331367456556
+    },
+    {
+      "countryiso3code": "HTI",
+      "date": "2025",
+      "value": 112.359715746475
+    },
+    {
+      "countryiso3code": "HND",
+      "date": "2025",
+      "value": 11.8640844280338
+    },
+    {
+      "countryiso3code": "HKG",
+      "date": "2025",
+      "value": 5.52457295433365
+    },
+    {
+      "countryiso3code": "HUN",
+      "date": "2025",
+      "value": 183.57556
+    },
+    {
+      "countryiso3code": "ISL",
+      "date": "2025",
+      "value": 151.367985
+    },
+    {
+      "countryiso3code": "IND",
+      "date": "2025",
+      "value": 20.0886288014602
+    },
+    {
+      "countryiso3code": "IDN",
+      "date": "2025",
+      "value": 4720.99750025346
+    },
+    {
+      "countryiso3code": "IRN",
+      "date": "2025",
+      "value": 147937.809998602
+    },
+    {
+      "countryiso3code": "IRQ",
+      "date": "2025",
+      "value": 492.933552332882
+    },
+    {
+      "countryiso3code": "IRL",
+      "date": "2025",
+      "value": 0.750891
+    },
+    {
+      "countryiso3code": "ISR",
+      "date": "2025",
+      "value": 3.487723
+    },
+    {
+      "countryiso3code": "ITA",
+      "date": "2025",
+      "value": 0.610275
+    },
+    {
+      "countryiso3code": "JAM",
+      "date": "2025",
+      "value": 95.7950373528488
+    },
+    {
+      "countryiso3code": "JPN",
+      "date": "2025",
+      "value": 97.08005
+    },
+    {
+      "countryiso3code": "JOR",
+      "date": "2025",
+      "value": 0.300588436411238
+    },
+    {
+      "countryiso3code": "KAZ",
+      "date": "2025",
+      "value": 172.827127700445
+    },
+    {
+      "countryiso3code": "KEN",
+      "date": "2025",
+      "value": 43.5471478663385
+    },
+    {
+      "countryiso3code": "KIR",
+      "date": "2025",
+      "value": 1.00874671689262
+    },
+    {
+      "countryiso3code": "KOR",
+      "date": "2025",
+      "value": 816.329274
+    },
+    {
+      "countryiso3code": "XKX",
+      "date": "2025",
+      "value": 0.362904088534196
+    },
+    {
+      "countryiso3code": "KWT",
+      "date": "2025",
+      "value": 0.175361574871678
+    },
+    {
+      "countryiso3code": "KGZ",
+      "date": "2025",
+      "value": 29.1935664341276
+    },
+    {
+      "countryiso3code": "LAO",
+      "date": "2025",
+      "value": 4577.46196269632
+    },
+    {
+      "countryiso3code": "LVA",
+      "date": "2025",
+      "value": 0.504702
+    },
+    {
+      "countryiso3code": "LBN",
+      "date": "2024",
+      "value": 33594.2483818204
+    },
+    {
+      "countryiso3code": "LSO",
+      "date": "2025",
+      "value": 6.11792216885233
+    },
+    {
+      "countryiso3code": "LBR",
+      "date": "2025",
+      "value": 0.462031881161655
+    },
+    {
+      "countryiso3code": "LBY",
+      "date": "2025",
+      "value": 2.07074496071786
+    },
+    {
+      "countryiso3code": "LTU",
+      "date": "2025",
+      "value": 0.513169
+    },
+    {
+      "countryiso3code": "LUX",
+      "date": "2025",
+      "value": 0.832451
+    },
+    {
+      "countryiso3code": "MAC",
+      "date": "2025",
+      "value": 4.44773830276597
+    },
+    {
+      "countryiso3code": "MDG",
+      "date": "2025",
+      "value": 1390.29172218468
+    },
+    {
+      "countryiso3code": "MWI",
+      "date": "2025",
+      "value": 619.005548775964
+    },
+    {
+      "countryiso3code": "MYS",
+      "date": "2025",
+      "value": 1.35504364404393
+    },
+    {
+      "countryiso3code": "MDV",
+      "date": "2025",
+      "value": 7.88991987219358
+    },
+    {
+      "countryiso3code": "MLI",
+      "date": "2025",
+      "value": 198.243965775836
+    },
+    {
+      "countryiso3code": "MLT",
+      "date": "2025",
+      "value": 0.58711979275282
+    },
+    {
+      "countryiso3code": "MHL",
+      "date": "2025",
+      "value": 0.946982695755452
+    },
+    {
+      "countryiso3code": "MRT",
+      "date": "2025",
+      "value": 11.391685569891
+    },
+    {
+      "countryiso3code": "MUS",
+      "date": "2025",
+      "value": 17.7493221711606
+    },
+    {
+      "countryiso3code": "MEX",
+      "date": "2025",
+      "value": 10.328951
+    },
+    {
+      "countryiso3code": "FSM",
+      "date": "2025",
+      "value": 0.95865080658499
+    },
+    {
+      "countryiso3code": "MDA",
+      "date": "2025",
+      "value": 7.48976511532315
+    },
+    {
+      "countryiso3code": "MNG",
+      "date": "2025",
+      "value": 1211.65358016366
+    },
+    {
+      "countryiso3code": "MNE",
+      "date": "2025",
+      "value": 0.370171163809184
+    },
+    {
+      "countryiso3code": "MAR",
+      "date": "2025",
+      "value": 3.93179684727296
+    },
+    {
+      "countryiso3code": "MOZ",
+      "date": "2025",
+      "value": 23.6620035302763
+    },
+    {
+      "countryiso3code": "MMR",
+      "date": "2025",
+      "value": 520.106449561224
+    },
+    {
+      "countryiso3code": "NAM",
+      "date": "2025",
+      "value": 7.27733758379859
+    },
+    {
+      "countryiso3code": "NRU",
+      "date": "2025",
+      "value": 1.59287093272538
+    },
+    {
+      "countryiso3code": "NPL",
+      "date": "2025",
+      "value": 33.8982001034302
+    },
+    {
+      "countryiso3code": "NLD",
+      "date": "2025",
+      "value": 0.746769
+    },
+    {
+      "countryiso3code": "NZL",
+      "date": "2025",
+      "value": 1.472957
+    },
+    {
+      "countryiso3code": "NIC",
+      "date": "2025",
+      "value": 12.5185500987327
+    },
+    {
+      "countryiso3code": "NER",
+      "date": "2025",
+      "value": 207.234045559658
+    },
+    {
+      "countryiso3code": "NGA",
+      "date": "2025",
+      "value": 195.022548515709
+    },
+    {
+      "countryiso3code": "MKD",
+      "date": "2025",
+      "value": 20.453219828119
+    },
+    {
+      "countryiso3code": "NOR",
+      "date": "2025",
+      "value": 9.451661
+    },
+    {
+      "countryiso3code": "OMN",
+      "date": "2025",
+      "value": 0.181339214175172
+    },
+    {
+      "countryiso3code": "PAK",
+      "date": "2025",
+      "value": 67.8368115155746
+    },
+    {
+      "countryiso3code": "PLW",
+      "date": "2025",
+      "value": 0.847328995677767
+    },
+    {
+      "countryiso3code": "PAN",
+      "date": "2025",
+      "value": 0.45076892365416
+    },
+    {
+      "countryiso3code": "PNG",
+      "date": "2025",
+      "value": 2.38719956855142
+    },
+    {
+      "countryiso3code": "PRY",
+      "date": "2025",
+      "value": 2627.11785121353
+    },
+    {
+      "countryiso3code": "PER",
+      "date": "2025",
+      "value": 1.83592285276037
+    },
+    {
+      "countryiso3code": "PHL",
+      "date": "2025",
+      "value": 19.069580238078
+    },
+    {
+      "countryiso3code": "POL",
+      "date": "2025",
+      "value": 1.969559
+    },
+    {
+      "countryiso3code": "PRT",
+      "date": "2025",
+      "value": 0.534218
+    },
+    {
+      "countryiso3code": "PRI",
+      "date": "2025",
+      "value": 0.778230137047568
+    },
+    {
+      "countryiso3code": "QAT",
+      "date": "2025",
+      "value": 2.0482980288714
+    },
+    {
+      "countryiso3code": "ROU",
+      "date": "2025",
+      "value": 1.97967891250975
+    },
+    {
+      "countryiso3code": "RUS",
+      "date": "2025",
+      "value": 29.6122633846497
+    },
+    {
+      "countryiso3code": "RWA",
+      "date": "2025",
+      "value": 385.463038224109
+    },
+    {
+      "countryiso3code": "WSM",
+      "date": "2025",
+      "value": 1.75413819197732
+    },
+    {
+      "countryiso3code": "SMR",
+      "date": "2023",
+      "value": 0.702590229204567
+    },
+    {
+      "countryiso3code": "STP",
+      "date": "2025",
+      "value": 13.8672557039219
+    },
+    {
+      "countryiso3code": "SAU",
+      "date": "2025",
+      "value": 1.75530234452142
+    },
+    {
+      "countryiso3code": "SEN",
+      "date": "2025",
+      "value": 208.211053506783
+    },
+    {
+      "countryiso3code": "SRB",
+      "date": "2025",
+      "value": 46.7970682889855
+    },
+    {
+      "countryiso3code": "SYC",
+      "date": "2025",
+      "value": 7.98797394952878
+    },
+    {
+      "countryiso3code": "SLE",
+      "date": "2025",
+      "value": 5.15883670629659
+    },
+    {
+      "countryiso3code": "SGP",
+      "date": "2025",
+      "value": 0.790885710223008
+    },
+    {
+      "countryiso3code": "SXM",
+      "date": "2025",
+      "value": 1.36183701233079
+    },
+    {
+      "countryiso3code": "SVK",
+      "date": "2025",
+      "value": 0.512288
+    },
+    {
+      "countryiso3code": "SVN",
+      "date": "2025",
+      "value": 0.558308
+    },
+    {
+      "countryiso3code": "SLB",
+      "date": "2025",
+      "value": 6.23162133063873
+    },
+    {
+      "countryiso3code": "SOM",
+      "date": "2025",
+      "value": 12115.8880855469
+    },
+    {
+      "countryiso3code": "ZAF",
+      "date": "2025",
+      "value": 7.42029658394341
+    },
+    {
+      "countryiso3code": "SSD",
+      "date": "2021",
+      "value": 126.743049621582
+    },
+    {
+      "countryiso3code": "ESP",
+      "date": "2025",
+      "value": 0.570991
+    },
+    {
+      "countryiso3code": "LKA",
+      "date": "2025",
+      "value": 88.2137716979226
+    },
+    {
+      "countryiso3code": "KNA",
+      "date": "2025",
+      "value": 1.85174655680503
+    },
+    {
+      "countryiso3code": "LCA",
+      "date": "2025",
+      "value": 1.38850270829587
+    },
+    {
+      "countryiso3code": "VCT",
+      "date": "2025",
+      "value": 1.48761704067186
+    },
+    {
+      "countryiso3code": "SDN",
+      "date": "2025",
+      "value": 1175.58773572252
+    },
+    {
+      "countryiso3code": "SUR",
+      "date": "2025",
+      "value": 11.6290001939516
+    },
+    {
+      "countryiso3code": "SWE",
+      "date": "2025",
+      "value": 8.548493
+    },
+    {
+      "countryiso3code": "CHE",
+      "date": "2025",
+      "value": 0.930746
+    },
+    {
+      "countryiso3code": "SYR",
+      "date": "2022",
+      "value": 807.95702765744
+    },
+    {
+      "countryiso3code": "TJK",
+      "date": "2025",
+      "value": 2.76890578758637
+    },
+    {
+      "countryiso3code": "TZA",
+      "date": "2025",
+      "value": 749.533488393139
+    },
+    {
+      "countryiso3code": "THA",
+      "date": "2025",
+      "value": 10.0922556843405
+    },
+    {
+      "countryiso3code": "TLS",
+      "date": "2025",
+      "value": 0.278816251223677
+    },
+    {
+      "countryiso3code": "TGO",
+      "date": "2025",
+      "value": 197.415755247599
+    },
+    {
+      "countryiso3code": "TON",
+      "date": "2025",
+      "value": 1.80792099963135
+    },
+    {
+      "countryiso3code": "TTO",
+      "date": "2025",
+      "value": 3.44833404244324
+    },
+    {
+      "countryiso3code": "TUN",
+      "date": "2025",
+      "value": 0.916013551631524
+    },
+    {
+      "countryiso3code": "TUR",
+      "date": "2025",
+      "value": 16.203626
+    },
+    {
+      "countryiso3code": "TKM",
+      "date": "2025",
+      "value": 1.57315223779675
+    },
+    {
+      "countryiso3code": "TCA",
+      "date": "2024",
+      "value": 0.986773622391009
+    },
+    {
+      "countryiso3code": "TUV",
+      "date": "2025",
+      "value": 1.38717699395366
+    },
+    {
+      "countryiso3code": "UGA",
+      "date": "2025",
+      "value": 1271.51526728309
+    },
+    {
+      "countryiso3code": "UKR",
+      "date": "2025",
+      "value": 12.9353983614283
+    },
+    {
+      "countryiso3code": "ARE",
+      "date": "2024",
+      "value": 2.32695589646038
+    },
+    {
+      "countryiso3code": "GBR",
+      "date": "2025",
+      "value": 0.677133
+    },
+    {
+      "countryiso3code": "USA",
+      "date": "2025",
+      "value": 1
+    },
+    {
+      "countryiso3code": "URY",
+      "date": "2025",
+      "value": 27.108346862201
+    },
+    {
+      "countryiso3code": "UZB",
+      "date": "2025",
+      "value": 3670.12629350113
+    },
+    {
+      "countryiso3code": "VUT",
+      "date": "2025",
+      "value": 107.389043283146
+    },
+    {
+      "countryiso3code": "VEN",
+      "date": "2011",
+      "value": 2.68098258972168E-11
+    },
+    {
+      "countryiso3code": "VNM",
+      "date": "2025",
+      "value": 6990.87070514029
+    },
+    {
+      "countryiso3code": "VIR",
+      "date": "2022",
+      "value": 0.890243717259396
+    },
+    {
+      "countryiso3code": "PSE",
+      "date": "2025",
+      "value": 0.63425809329856
+    },
+    {
+      "countryiso3code": "YEM",
+      "date": "2013",
+      "value": 93.6313171386719
+    },
+    {
+      "countryiso3code": "ZMB",
+      "date": "2025",
+      "value": 7.56139268212565
+    },
+    {
+      "countryiso3code": "ZWE",
+      "date": "2025",
+      "value": 14.8477864567247
+    }
+  ],
+  "fx": [
+    {
+      "countryiso3code": "EMU",
+      "date": "2025",
+      "value": 0.88496895841236
+    },
+    {
+      "countryiso3code": "AFG",
+      "date": "2020",
+      "value": 76.8135364354897
+    },
+    {
+      "countryiso3code": "ALB",
+      "date": "2025",
+      "value": 86.8033333333333
+    },
+    {
+      "countryiso3code": "DZA",
+      "date": "2025",
+      "value": 131.605925
+    },
+    {
+      "countryiso3code": "ASM",
+      "date": "2025",
+      "value": 1
+    },
+    {
+      "countryiso3code": "AND",
+      "date": "2025",
+      "value": 0.887144250370587
+    },
+    {
+      "countryiso3code": "AGO",
+      "date": "2025",
+      "value": 911.99303781631
+    },
+    {
+      "countryiso3code": "ATG",
+      "date": "2025",
+      "value": 2.7
+    },
+    {
+      "countryiso3code": "ARG",
+      "date": "2025",
+      "value": 1240.85125
+    },
+    {
+      "countryiso3code": "ARM",
+      "date": "2025",
+      "value": 387.010152166483
+    },
+    {
+      "countryiso3code": "ABW",
+      "date": "2025",
+      "value": 1.79
+    },
+    {
+      "countryiso3code": "AUS",
+      "date": "2025",
+      "value": 1.5519978866485
+    },
+    {
+      "countryiso3code": "AUT",
+      "date": "2025",
+      "value": 0.88496895841236
+    },
+    {
+      "countryiso3code": "AZE",
+      "date": "2025",
+      "value": 1.7
+    },
+    {
+      "countryiso3code": "BHS",
+      "date": "2025",
+      "value": 1
+    },
+    {
+      "countryiso3code": "BHR",
+      "date": "2025",
+      "value": 0.376
+    },
+    {
+      "countryiso3code": "BGD",
+      "date": "2025",
+      "value": 121.920836605034
+    },
+    {
+      "countryiso3code": "BRB",
+      "date": "2025",
+      "value": 2
+    },
+    {
+      "countryiso3code": "BLR",
+      "date": "2025",
+      "value": 3.069175
+    },
+    {
+      "countryiso3code": "BEL",
+      "date": "2025",
+      "value": 0.88496895841236
+    },
+    {
+      "countryiso3code": "BLZ",
+      "date": "2025",
+      "value": 2
+    },
+    {
+      "countryiso3code": "BEN",
+      "date": "2025",
+      "value": 581.928481040339
+    },
+    {
+      "countryiso3code": "BMU",
+      "date": "2025",
+      "value": 1
+    },
+    {
+      "countryiso3code": "BTN",
+      "date": "2025",
+      "value": 87.1584483507393
+    },
+    {
+      "countryiso3code": "BOL",
+      "date": "2025",
+      "value": 6.91
+    },
+    {
+      "countryiso3code": "BIH",
+      "date": "2025",
+      "value": 1.73592901689708
+    },
+    {
+      "countryiso3code": "BWA",
+      "date": "2025",
+      "value": 13.5023833333333
+    },
+    {
+      "countryiso3code": "BRA",
+      "date": "2025",
+      "value": 5.58728623856661
+    },
+    {
+      "countryiso3code": "BRN",
+      "date": "2025",
+      "value": 1.307595108858
+    },
+    {
+      "countryiso3code": "BGR",
+      "date": "2025",
+      "value": 1.73519166666666
+    },
+    {
+      "countryiso3code": "BFA",
+      "date": "2025",
+      "value": 581.928481040339
+    },
+    {
+      "countryiso3code": "BDI",
+      "date": "2025",
+      "value": 2943.1375
+    },
+    {
+      "countryiso3code": "CPV",
+      "date": "2025",
+      "value": 97.8631517010164
+    },
+    {
+      "countryiso3code": "KHM",
+      "date": "2025",
+      "value": 4013.43310400665
+    },
+    {
+      "countryiso3code": "CMR",
+      "date": "2025",
+      "value": 581.928481040339
+    },
+    {
+      "countryiso3code": "CAN",
+      "date": "2025",
+      "value": 1.39810565893901
+    },
+    {
+      "countryiso3code": "CYM",
+      "date": "2025",
+      "value": 0.83333
+    },
+    {
+      "countryiso3code": "CAF",
+      "date": "2025",
+      "value": 581.928481040339
+    },
+    {
+      "countryiso3code": "TCD",
+      "date": "2025",
+      "value": 581.928481040339
+    },
+    {
+      "countryiso3code": "CHI",
+      "date": "2025",
+      "value": 0.759473957338607
+    },
+    {
+      "countryiso3code": "CHL",
+      "date": "2025",
+      "value": 951.329454191033
+    },
+    {
+      "countryiso3code": "CHN",
+      "date": "2025",
+      "value": 7.18984737402171
+    },
+    {
+      "countryiso3code": "COL",
+      "date": "2025",
+      "value": 4053.13583333333
+    },
+    {
+      "countryiso3code": "COM",
+      "date": "2025",
+      "value": 435.376187289972
+    },
+    {
+      "countryiso3code": "COD",
+      "date": "2025",
+      "value": 2693.24060103248
+    },
+    {
+      "countryiso3code": "COG",
+      "date": "2025",
+      "value": 581.928481040339
+    },
+    {
+      "countryiso3code": "CRI",
+      "date": "2025",
+      "value": 503.496832373272
+    },
+    {
+      "countryiso3code": "CIV",
+      "date": "2025",
+      "value": 581.928481040339
+    },
+    {
+      "countryiso3code": "HRV",
+      "date": "2025",
+      "value": 0.88496895841236
+    },
+    {
+      "countryiso3code": "CUB",
+      "date": "1974",
+      "value": 0.821999999
+    },
+    {
+      "countryiso3code": "CUW",
+      "date": "2025",
+      "value": 1.79
+    },
+    {
+      "countryiso3code": "CYP",
+      "date": "2025",
+      "value": 0.88496895841236
+    },
+    {
+      "countryiso3code": "CZE",
+      "date": "2025",
+      "value": 21.882
+    },
+    {
+      "countryiso3code": "DNK",
+      "date": "2025",
+      "value": 6.62182508333333
+    },
+    {
+      "countryiso3code": "DJI",
+      "date": "2025",
+      "value": 177.721
+    },
+    {
+      "countryiso3code": "DMA",
+      "date": "2025",
+      "value": 2.7
+    },
+    {
+      "countryiso3code": "DOM",
+      "date": "2025",
+      "value": 61.9865666666666
+    },
+    {
+      "countryiso3code": "ECU",
+      "date": "2025",
+      "value": 1
+    },
+    {
+      "countryiso3code": "EGY",
+      "date": "2025",
+      "value": 49.2277558333333
+    },
+    {
+      "countryiso3code": "SLV",
+      "date": "2025",
+      "value": 1
+    },
+    {
+      "countryiso3code": "GNQ",
+      "date": "2025",
+      "value": 581.928481040339
+    },
+    {
+      "countryiso3code": "ERI",
+      "date": "2025",
+      "value": 15.075
+    },
+    {
+      "countryiso3code": "EST",
+      "date": "2025",
+      "value": 0.88496895841236
+    },
+    {
+      "countryiso3code": "SWZ",
+      "date": "2025",
+      "value": 17.8889209208377
+    },
+    {
+      "countryiso3code": "ETH",
+      "date": "2024",
+      "value": 82.6013363504764
+    },
+    {
+      "countryiso3code": "FRO",
+      "date": "2025",
+      "value": 6.62182508333333
+    },
+    {
+      "countryiso3code": "FJI",
+      "date": "2025",
+      "value": 2.29903333333333
+    },
+    {
+      "countryiso3code": "FIN",
+      "date": "2025",
+      "value": 0.88496895841236
+    },
+    {
+      "countryiso3code": "FRA",
+      "date": "2025",
+      "value": 0.88496895841236
+    },
+    {
+      "countryiso3code": "PYF",
+      "date": "2025",
+      "value": 105.864431541947
+    },
+    {
+      "countryiso3code": "GAB",
+      "date": "2025",
+      "value": 581.928481040339
+    },
+    {
+      "countryiso3code": "GMB",
+      "date": "2025",
+      "value": 71.2893818242692
+    },
+    {
+      "countryiso3code": "GEO",
+      "date": "2025",
+      "value": 2.74264166666666
+    },
+    {
+      "countryiso3code": "DEU",
+      "date": "2025",
+      "value": 0.88496895841236
+    },
+    {
+      "countryiso3code": "GHA",
+      "date": "2025",
+      "value": 12.556825
+    },
+    {
+      "countryiso3code": "GIB",
+      "date": "2025",
+      "value": 0.759473957338607
+    },
+    {
+      "countryiso3code": "GRC",
+      "date": "2025",
+      "value": 0.88496895841236
+    },
+    {
+      "countryiso3code": "GRL",
+      "date": "2025",
+      "value": 6.62182508333333
+    },
+    {
+      "countryiso3code": "GRD",
+      "date": "2025",
+      "value": 2.7
+    },
+    {
+      "countryiso3code": "GUM",
+      "date": "2025",
+      "value": 1
+    },
+    {
+      "countryiso3code": "GTM",
+      "date": "2025",
+      "value": 7.68012458333333
+    },
+    {
+      "countryiso3code": "GIN",
+      "date": "2020",
+      "value": 9565.08218343833
+    },
+    {
+      "countryiso3code": "GNB",
+      "date": "2025",
+      "value": 581.928481040339
+    },
+    {
+      "countryiso3code": "GUY",
+      "date": "2025",
+      "value": 208.5
+    },
+    {
+      "countryiso3code": "HTI",
+      "date": "2025",
+      "value": 130.626409210526
+    },
+    {
+      "countryiso3code": "HND",
+      "date": "2025",
+      "value": 25.9526748179551
+    },
+    {
+      "countryiso3code": "HKG",
+      "date": "2025",
+      "value": 7.79708333333333
+    },
+    {
+      "countryiso3code": "HUN",
+      "date": "2025",
+      "value": 353.14
+    },
+    {
+      "countryiso3code": "ISL",
+      "date": "2025",
+      "value": 128.44148705495
+    },
+    {
+      "countryiso3code": "IND",
+      "date": "2025",
+      "value": 87.1584483507393
+    },
+    {
+      "countryiso3code": "IDN",
+      "date": "2025",
+      "value": 16477.8651797835
+    },
+    {
+      "countryiso3code": "IRN",
+      "date": "2023",
+      "value": 42000
+    },
+    {
+      "countryiso3code": "IRQ",
+      "date": "2025",
+      "value": 1300
+    },
+    {
+      "countryiso3code": "IRL",
+      "date": "2025",
+      "value": 0.88496895841236
+    },
+    {
+      "countryiso3code": "IMN",
+      "date": "2025",
+      "value": 0.759473957338607
+    },
+    {
+      "countryiso3code": "ISR",
+      "date": "2025",
+      "value": 3.45189166666666
+    },
+    {
+      "countryiso3code": "ITA",
+      "date": "2025",
+      "value": 0.88496895841236
+    },
+    {
+      "countryiso3code": "JAM",
+      "date": "2025",
+      "value": 159.096428305752
+    },
+    {
+      "countryiso3code": "JPN",
+      "date": "2025",
+      "value": 149.657926890951
+    },
+    {
+      "countryiso3code": "JOR",
+      "date": "2025",
+      "value": 0.71
+    },
+    {
+      "countryiso3code": "KAZ",
+      "date": "2025",
+      "value": 521.035
+    },
+    {
+      "countryiso3code": "KEN",
+      "date": "2025",
+      "value": 129.302572099377
+    },
+    {
+      "countryiso3code": "KIR",
+      "date": "2025",
+      "value": 1.5519978866485
+    },
+    {
+      "countryiso3code": "KOR",
+      "date": "2025",
+      "value": 1422.44083333333
+    },
+    {
+      "countryiso3code": "XKX",
+      "date": "2025",
+      "value": 0.887144250370587
+    },
+    {
+      "countryiso3code": "KWT",
+      "date": "2025",
+      "value": 0.306454776364577
+    },
+    {
+      "countryiso3code": "KGZ",
+      "date": "2025",
+      "value": 87.3598319399642
+    },
+    {
+      "countryiso3code": "LAO",
+      "date": "2025",
+      "value": 20444.1366516587
+    },
+    {
+      "countryiso3code": "LVA",
+      "date": "2025",
+      "value": 0.88496895841236
+    },
+    {
+      "countryiso3code": "LBN",
+      "date": "2025",
+      "value": 89500
+    },
+    {
+      "countryiso3code": "LSO",
+      "date": "2025",
+      "value": 17.8887489855833
+    },
+    {
+      "countryiso3code": "LBR",
+      "date": "2024",
+      "value": 191.306666666666
+    },
+    {
+      "countryiso3code": "LBY",
+      "date": "2025",
+      "value": 5.30256666666666
+    },
+    {
+      "countryiso3code": "LIE",
+      "date": "2025",
+      "value": 0.831355833333333
+    },
+    {
+      "countryiso3code": "LTU",
+      "date": "2025",
+      "value": 0.88496895841236
+    },
+    {
+      "countryiso3code": "LUX",
+      "date": "2025",
+      "value": 0.88496895841236
+    },
+    {
+      "countryiso3code": "MAC",
+      "date": "2025",
+      "value": 8.02981025
+    },
+    {
+      "countryiso3code": "MDG",
+      "date": "2025",
+      "value": 4529.75125196404
+    },
+    {
+      "countryiso3code": "MWI",
+      "date": "2023",
+      "value": 1161.09436666666
+    },
+    {
+      "countryiso3code": "MYS",
+      "date": "2025",
+      "value": 4.28442415048243
+    },
+    {
+      "countryiso3code": "MDV",
+      "date": "2025",
+      "value": 15.415677547363
+    },
+    {
+      "countryiso3code": "MLI",
+      "date": "2025",
+      "value": 581.928481040339
+    },
+    {
+      "countryiso3code": "MLT",
+      "date": "2025",
+      "value": 0.88496895841236
+    },
+    {
+      "countryiso3code": "MHL",
+      "date": "2025",
+      "value": 1
+    },
+    {
+      "countryiso3code": "MRT",
+      "date": "2023",
+      "value": 36.4891666666666
+    },
+    {
+      "countryiso3code": "MUS",
+      "date": "2025",
+      "value": 45.9969666666666
+    },
+    {
+      "countryiso3code": "MEX",
+      "date": "2025",
+      "value": 19.2375083333333
+    },
+    {
+      "countryiso3code": "FSM",
+      "date": "2025",
+      "value": 1
+    },
+    {
+      "countryiso3code": "MDA",
+      "date": "2025",
+      "value": 17.3778474404761
+    },
+    {
+      "countryiso3code": "MCO",
+      "date": "2025",
+      "value": 0.88496895841236
+    },
+    {
+      "countryiso3code": "MNG",
+      "date": "2025",
+      "value": 3545.14356555046
+    },
+    {
+      "countryiso3code": "MNE",
+      "date": "2025",
+      "value": 0.887144250370587
+    },
+    {
+      "countryiso3code": "MAR",
+      "date": "2025",
+      "value": 9.35027697089946
+    },
+    {
+      "countryiso3code": "MOZ",
+      "date": "2024",
+      "value": 63.905
+    },
+    {
+      "countryiso3code": "MMR",
+      "date": "2020",
+      "value": 1381.61916666666
+    },
+    {
+      "countryiso3code": "NAM",
+      "date": "2025",
+      "value": 17.8887333333333
+    },
+    {
+      "countryiso3code": "NRU",
+      "date": "2025",
+      "value": 1.5519978866485
+    },
+    {
+      "countryiso3code": "NPL",
+      "date": "2025",
+      "value": 139.115437592695
+    },
+    {
+      "countryiso3code": "NLD",
+      "date": "2025",
+      "value": 0.88496895841236
+    },
+    {
+      "countryiso3code": "NCL",
+      "date": "2025",
+      "value": 105.864431541947
+    },
+    {
+      "countryiso3code": "NZL",
+      "date": "2025",
+      "value": 1.72010833333333
+    },
+    {
+      "countryiso3code": "NIC",
+      "date": "2025",
+      "value": 36.6243
+    },
+    {
+      "countryiso3code": "NER",
+      "date": "2025",
+      "value": 581.928481040339
+    },
+    {
+      "countryiso3code": "NGA",
+      "date": "2025",
+      "value": 1518.38094813367
+    },
+    {
+      "countryiso3code": "MKD",
+      "date": "2025",
+      "value": 54.6549666666666
+    },
+    {
+      "countryiso3code": "MNP",
+      "date": "2025",
+      "value": 1
+    },
+    {
+      "countryiso3code": "NOR",
+      "date": "2025",
+      "value": 10.3958333333333
+    },
+    {
+      "countryiso3code": "OMN",
+      "date": "2025",
+      "value": 0.3845
+    },
+    {
+      "countryiso3code": "PAK",
+      "date": "2025",
+      "value": 281.143001173202
+    },
+    {
+      "countryiso3code": "PLW",
+      "date": "2025",
+      "value": 1
+    },
+    {
+      "countryiso3code": "PAN",
+      "date": "2025",
+      "value": 1
+    },
+    {
+      "countryiso3code": "PNG",
+      "date": "2025",
+      "value": 4.12272372720281
+    },
+    {
+      "countryiso3code": "PRY",
+      "date": "2025",
+      "value": 7545.4467553741
+    },
+    {
+      "countryiso3code": "PER",
+      "date": "2025",
+      "value": 3.56706380329909
+    },
+    {
+      "countryiso3code": "PHL",
+      "date": "2025",
+      "value": 57.5050971489714
+    },
+    {
+      "countryiso3code": "POL",
+      "date": "2025",
+      "value": 3.76054166666666
+    },
+    {
+      "countryiso3code": "PRT",
+      "date": "2025",
+      "value": 0.88496895841236
+    },
+    {
+      "countryiso3code": "PRI",
+      "date": "2025",
+      "value": 1
+    },
+    {
+      "countryiso3code": "QAT",
+      "date": "2025",
+      "value": 3.64
+    },
+    {
+      "countryiso3code": "ROU",
+      "date": "2025",
+      "value": 4.47053333333333
+    },
+    {
+      "countryiso3code": "RUS",
+      "date": "2025",
+      "value": 83.6525
+    },
+    {
+      "countryiso3code": "RWA",
+      "date": "2025",
+      "value": 1428.47827558333
+    },
+    {
+      "countryiso3code": "WSM",
+      "date": "2025",
+      "value": 2.79150381915391
+    },
+    {
+      "countryiso3code": "SMR",
+      "date": "2025",
+      "value": 0.887144250370587
+    },
+    {
+      "countryiso3code": "STP",
+      "date": "2025",
+      "value": 21.7450517869566
+    },
+    {
+      "countryiso3code": "SAU",
+      "date": "2025",
+      "value": 3.75
+    },
+    {
+      "countryiso3code": "SEN",
+      "date": "2025",
+      "value": 581.928481040339
+    },
+    {
+      "countryiso3code": "SRB",
+      "date": "2025",
+      "value": 103.9754
+    },
+    {
+      "countryiso3code": "SYC",
+      "date": "2025",
+      "value": 14.7254562696937
+    },
+    {
+      "countryiso3code": "SLE",
+      "date": "2023",
+      "value": 21.3048751103817
+    },
+    {
+      "countryiso3code": "SGP",
+      "date": "2025",
+      "value": 1.30745
+    },
+    {
+      "countryiso3code": "SXM",
+      "date": "2025",
+      "value": 1.79
+    },
+    {
+      "countryiso3code": "SVK",
+      "date": "2025",
+      "value": 0.88496895841236
+    },
+    {
+      "countryiso3code": "SVN",
+      "date": "2025",
+      "value": 0.88496895841236
+    },
+    {
+      "countryiso3code": "SLB",
+      "date": "2025",
+      "value": 8.32684233252032
+    },
+    {
+      "countryiso3code": "SOM",
+      "date": "2017",
+      "value": 23097.9873219373
+    },
+    {
+      "countryiso3code": "ZAF",
+      "date": "2025",
+      "value": 17.8887489855833
+    },
+    {
+      "countryiso3code": "SSD",
+      "date": "2024",
+      "value": 2163.10387269883
+    },
+    {
+      "countryiso3code": "ESP",
+      "date": "2025",
+      "value": 0.88496895841236
+    },
+    {
+      "countryiso3code": "LKA",
+      "date": "2025",
+      "value": 300.851958333333
+    },
+    {
+      "countryiso3code": "KNA",
+      "date": "2025",
+      "value": 2.7
+    },
+    {
+      "countryiso3code": "LCA",
+      "date": "2025",
+      "value": 2.7
+    },
+    {
+      "countryiso3code": "MAF",
+      "date": "2025",
+      "value": 0.88496895841236
+    },
+    {
+      "countryiso3code": "VCT",
+      "date": "2025",
+      "value": 2.7
+    },
+    {
+      "countryiso3code": "SDN",
+      "date": "2022",
+      "value": 546.75885
+    },
+    {
+      "countryiso3code": "SUR",
+      "date": "2025",
+      "value": 37.2601791666666
+    },
+    {
+      "countryiso3code": "SWE",
+      "date": "2025",
+      "value": 9.82070570950185
+    },
+    {
+      "countryiso3code": "CHE",
+      "date": "2025",
+      "value": 0.831355833333333
+    },
+    {
+      "countryiso3code": "SYR",
+      "date": "2022",
+      "value": 2505.74691085873
+    },
+    {
+      "countryiso3code": "TJK",
+      "date": "2025",
+      "value": 10.0177083333333
+    },
+    {
+      "countryiso3code": "TZA",
+      "date": "2024",
+      "value": 2597.90041666666
+    },
+    {
+      "countryiso3code": "THA",
+      "date": "2025",
+      "value": 32.882809252867
+    },
+    {
+      "countryiso3code": "TLS",
+      "date": "2025",
+      "value": 1
+    },
+    {
+      "countryiso3code": "TGO",
+      "date": "2025",
+      "value": 581.928481040339
+    },
+    {
+      "countryiso3code": "TON",
+      "date": "2025",
+      "value": 2.41052686435725
+    },
+    {
+      "countryiso3code": "TTO",
+      "date": "2025",
+      "value": 6.74884660621026
+    },
+    {
+      "countryiso3code": "TUN",
+      "date": "2025",
+      "value": 2.99736666666666
+    },
+    {
+      "countryiso3code": "TUR",
+      "date": "2025",
+      "value": 39.4548130977982
+    },
+    {
+      "countryiso3code": "TKM",
+      "date": "2001",
+      "value": 5200
+    },
+    {
+      "countryiso3code": "TCA",
+      "date": "2025",
+      "value": 1
+    },
+    {
+      "countryiso3code": "TUV",
+      "date": "2025",
+      "value": 1.5519978866485
+    },
+    {
+      "countryiso3code": "UGA",
+      "date": "2025",
+      "value": 3602.98994206813
+    },
+    {
+      "countryiso3code": "UKR",
+      "date": "2025",
+      "value": 41.6890720433333
+    },
+    {
+      "countryiso3code": "ARE",
+      "date": "2025",
+      "value": 3.6725
+    },
+    {
+      "countryiso3code": "GBR",
+      "date": "2025",
+      "value": 0.759473957338607
+    },
+    {
+      "countryiso3code": "USA",
+      "date": "2025",
+      "value": 1
+    },
+    {
+      "countryiso3code": "URY",
+      "date": "2025",
+      "value": 41.1909791666666
+    },
+    {
+      "countryiso3code": "UZB",
+      "date": "2025",
+      "value": 12579.3943476702
+    },
+    {
+      "countryiso3code": "VUT",
+      "date": "2025",
+      "value": 120.324285714285
+    },
+    {
+      "countryiso3code": "VEN",
+      "date": "2017",
+      "value": 9.975
+    },
+    {
+      "countryiso3code": "VNM",
+      "date": "2024",
+      "value": 24164.8858333333
+    },
+    {
+      "countryiso3code": "VIR",
+      "date": "2025",
+      "value": 1
+    },
+    {
+      "countryiso3code": "YEM",
+      "date": "2023",
+      "value": 1355.11637864823
+    },
+    {
+      "countryiso3code": "ZMB",
+      "date": "2025",
+      "value": 25.2756892021939
+    },
+    {
+      "countryiso3code": "ZWE",
+      "date": "2025",
+      "value": 26.5961940841935
+    }
+  ],
+  "lastUpdated": "2026-11-11"
+}

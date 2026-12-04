@@ -1,0 +1,10 @@
+{
+  "name": "worldwide",
+  "version": "0.1.0",
+  "description": "Purchasing-power-adjusted app prices on the App Store and Google Play: plan, explain and apply them by asking Claude. Needs Bun.",
+  "author": { "name": "Michael Yoon" },
+  "homepage": "https://github.com/michaelyoon/worldwide#readme",
+  "repository": "https://github.com/michaelyoon/worldwide",
+  "license": "MIT",
+  "keywords": ["pricing", "app-store", "google-play", "purchasing-power-parity", "mcp"]
+}

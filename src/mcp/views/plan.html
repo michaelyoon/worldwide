@@ -1,0 +1,480 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Worldwide plan</title>
+<!--
+  A plan's countries, used two ways (page.ts):
+  - An MCP App view: the host (Claude) shows it in a sandboxed iframe and passes it the plan tool's
+    result; the view asks the server for every country through the host (plan_countries, a tool
+    only the view calls). The bridge is the MCP Apps protocol (2026-01-26), written out here rather
+    than bundled from the SDK, so the file needs no build step.
+  - A page of its own (plan_page, `worldwide plan --html`, an artifact made from that file): the
+    plan's data is written into a <script id="plan-data">, and the page renders it with no host.
+  Self-contained either way, with no network access of its own.
+-->
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: var(--color-background-primary, #ffffff);
+    --bg-2: var(--color-background-secondary, #f6f6f4);
+    --text: var(--color-text-primary, #1f1f1d);
+    --text-2: var(--color-text-secondary, #6b6b66);
+    --line: var(--color-border-tertiary, #e6e5e0);
+    --line-2: var(--color-border-secondary, #d4d3cc);
+    --warn: var(--color-text-warning, #9a6700);
+    --warn-bg: var(--color-background-warning, #fff6dd);
+    --info: var(--color-text-info, #1f6feb);
+    --changed-bg: var(--color-background-info, #eef4ff);
+    --radius: var(--border-radius-md, 8px);
+    --font: var(--font-sans, -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: var(--color-background-primary, #1f1f1e);
+      --bg-2: var(--color-background-secondary, #2a2a28);
+      --text: var(--color-text-primary, #ecebe6);
+      --text-2: var(--color-text-secondary, #a3a29b);
+      --line: var(--color-border-tertiary, #34342f);
+      --line-2: var(--color-border-secondary, #46463f);
+      --warn: var(--color-text-warning, #e3b341);
+      --warn-bg: var(--color-background-warning, #3a2f12);
+      --info: var(--color-text-info, #7aa7ff);
+      --changed-bg: var(--color-background-info, #1d2a40);
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: var(--color-background-primary, #1f1f1e);
+    --bg-2: var(--color-background-secondary, #2a2a28);
+    --text: var(--color-text-primary, #ecebe6);
+    --text-2: var(--color-text-secondary, #a3a29b);
+    --line: var(--color-border-tertiary, #34342f);
+    --line-2: var(--color-border-secondary, #46463f);
+    --warn: var(--color-text-warning, #e3b341);
+    --warn-bg: var(--color-background-warning, #3a2f12);
+    --info: var(--color-text-info, #7aa7ff);
+    --changed-bg: var(--color-background-info, #1d2a40);
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--bg); color: var(--text); font: 14px/1.45 var(--font); }
+  body { padding: 14px 16px 16px; }
+  h1 { font-size: 15px; font-weight: 600; margin: 0; }
+  .eyebrow { color: var(--text-2); font-size: 12px; margin-bottom: 1px; }
+  .kind { display: inline-block; vertical-align: 1px; margin-left: 6px; border: 1px solid var(--line-2); border-radius: 999px; padding: 0 8px; font-size: 12px; font-weight: 500; color: var(--text-2); }
+  .sub { color: var(--text-2); font-size: 13px; margin-top: 4px; }
+  .facts { display: grid; grid-template-columns: max-content 1fr; gap: 3px 14px; margin: 10px 0 12px; font-size: 13px; }
+  .facts dt { color: var(--text-2); }
+  .facts dd { margin: 0; }
+  .facts b { font-weight: 600; font-variant-numeric: tabular-nums; }
+  .facts .sep { color: var(--text-2); padding: 0 4px; }
+  .bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 10px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+  .apply { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; margin: 0 0 12px; padding: 10px 12px; border: 1px solid var(--line-2); border-radius: var(--radius); font-size: 13px; }
+  .apply p { margin: 0; flex: 1 1 100%; }
+  .apply .busy { display: flex; align-items: center; gap: 10px; }
+  .apply ul { margin: 4px 0 0; padding-left: 18px; }
+  .apply.ok { border-color: var(--info); background: var(--changed-bg); }
+  .apply.bad { border-color: var(--warn); background: var(--warn-bg); }
+  .primary { border: 1px solid var(--text); background: var(--text); color: var(--bg); border-radius: var(--radius); padding: 5px 12px; font: inherit; font-size: 13px; font-weight: 600; cursor: pointer; }
+  .primary:disabled { opacity: .6; cursor: default; }
+  .primary:focus-visible { outline: 2px solid var(--info); outline-offset: 2px; }
+  .spinner { width: 12px; height: 12px; border: 2px solid var(--line-2); border-top-color: var(--text); border-radius: 50%; animation: spin .8s linear infinite; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  @media (prefers-reduced-motion: reduce) { .spinner { animation: none; } }
+  .chip { border: 1px solid var(--line-2); background: var(--bg); color: var(--text); border-radius: 999px; padding: 3px 10px; font: inherit; font-size: 13px; cursor: pointer; }
+  .chip[aria-pressed="true"] { background: var(--text); color: var(--bg); border-color: var(--text); }
+  .chip .n { opacity: .7; margin-left: 4px; font-variant-numeric: tabular-nums; }
+  input[type="search"] { flex: 1 1 160px; min-width: 0; max-width: 260px; margin-left: auto; border: 1px solid var(--line-2); background: var(--bg); color: var(--text); border-radius: var(--radius); padding: 5px 9px; font: inherit; font-size: 13px; }
+  .scroll { overflow: auto; max-height: 520px; border: 1px solid var(--line); border-radius: var(--radius); }
+  table { border-collapse: collapse; width: 100%; font-size: 13px; font-variant-numeric: tabular-nums; }
+  th, td { text-align: left; padding: 6px 10px; border-bottom: 1px solid var(--line); white-space: nowrap; vertical-align: top; }
+  th { position: sticky; top: 0; background: var(--bg-2); font-weight: 600; font-size: 12px; color: var(--text-2); z-index: 1; }
+  th button { all: unset; cursor: pointer; }
+  th button:focus-visible, .chip:focus-visible, tr.row:focus-visible { outline: 2px solid var(--info); outline-offset: -2px; }
+  tr.row { cursor: pointer; }
+  tr.row:hover td { background: var(--bg-2); }
+  tr.changed td:first-child { box-shadow: inset 3px 0 0 var(--info); }
+  .to { color: var(--info); font-weight: 600; }
+  .muted { color: var(--text-2); }
+  .num { text-align: right; }
+  .warn { color: var(--warn); }
+  tr.detail td { background: var(--bg-2); white-space: normal; color: var(--text); padding: 8px 12px 10px 13px; }
+  tr.detail p { margin: 0 0 4px; }
+  tr.detail .store { color: var(--text-2); }
+  tr.detail .w { color: var(--warn); background: var(--warn-bg); border-radius: 6px; padding: 4px 8px; margin-top: 6px; }
+  .empty, .status { padding: 18px; color: var(--text-2); text-align: center; }
+  .error { color: var(--warn); white-space: pre-wrap; }
+  td.name { white-space: normal; min-width: 110px; }
+  /* As a page of its own (a file or an artifact): centered, and the table taller. */
+  .standalone body { max-width: 980px; margin: 0 auto; padding: 24px 16px 32px; }
+  .standalone .scroll { max-height: 75vh; }
+  .foot { color: var(--text-2); font-size: 12px; margin: 12px 0 0; }
+  .flag { margin-right: 6px; }
+  td.na { color: var(--text-2); font-style: italic; }
+  abbr[title] { text-decoration: none; cursor: help; }
+  /* The chat column is about 650px wide: Income shows only with room to spare (row details explain it). */
+  @media (max-width: 760px) { .wide { display: none; } }
+  @media (max-width: 560px) { .opt { display: none; } input[type="search"] { max-width: none; margin-left: 0; } }
+</style>
+</head>
+<body>
+<div id="app"><p class="status">Waiting for the plan…</p></div>
+<script>
+(() => {
+  'use strict';
+  const PROTOCOL = '2026-01-26';
+  const app = document.getElementById('app');
+  // A page with its plan written in (a local file, or an artifact made from one) needs no host.
+  const embedded = document.getElementById('plan-data');
+
+  // ---- The MCP Apps bridge: JSON-RPC 2.0 over postMessage with the host. ----
+  let nextId = 1;
+  const pending = new Map();
+  const post = (msg) => window.parent.postMessage({ jsonrpc: '2.0', ...msg }, '*');
+  const request = (method, params) =>
+    new Promise((resolve, reject) => {
+      const id = nextId++;
+      pending.set(id, { resolve, reject });
+      post({ id, method, params });
+    });
+  const notify = (method, params) => post({ method, params });
+
+  window.addEventListener('message', (e) => {
+    if (e.source !== window.parent) return;
+    const m = e.data;
+    if (!m || m.jsonrpc !== '2.0') return;
+    if (m.id !== undefined && m.method === undefined) {
+      const p = pending.get(m.id);
+      if (!p) return;
+      pending.delete(m.id);
+      if (m.error) p.reject(new Error(m.error.message || 'The host refused the request.'));
+      else p.resolve(m.result);
+      return;
+    }
+    if (m.method === 'ui/notifications/tool-result') void onToolResult(m.params);
+    else if (m.method === 'ui/notifications/host-context-changed') applyContext(m.params);
+    else if (m.method === 'ui/notifications/tool-cancelled') show('<p class="status">The plan was cancelled.</p>');
+    // Requests from the host (ping, ui/resource-teardown): nothing to clean up, so answer at once.
+    if (m.id !== undefined && m.method !== undefined) post({ id: m.id, result: {} });
+  });
+
+  function applyContext(ctx) {
+    if (!ctx) return;
+    if (ctx.theme === 'light' || ctx.theme === 'dark') document.documentElement.dataset.theme = ctx.theme;
+    const vars = ctx.styles && ctx.styles.variables;
+    if (vars) for (const [k, v] of Object.entries(vars)) if (k.startsWith('--') && typeof v === 'string') document.documentElement.style.setProperty(k, v);
+  }
+
+  // The host sizes the iframe to what the view says it needs.
+  let lastHeight = 0;
+  const reportSize = () => {
+    const height = Math.ceil(document.documentElement.getBoundingClientRect().height);
+    if (height !== lastHeight) {
+      lastHeight = height;
+      notify('ui/notifications/size-changed', { height });
+    }
+  };
+  if (!embedded) {
+    new ResizeObserver(reportSize).observe(document.documentElement);
+    request('ui/initialize', { appInfo: { name: 'worldwide-plan', version: '1' }, appCapabilities: {}, protocolVersion: PROTOCOL })
+      .then((r) => {
+        applyContext(r && r.hostContext);
+        notify('ui/notifications/initialized', {});
+        reportSize();
+      })
+      .catch((e) => show(`<p class="status error">${esc(e.message)}</p>`));
+  }
+
+  // ---- The plan. ----
+  const textOf = (result) => (result && result.content || []).find((c) => c.type === 'text')?.text ?? '';
+
+  async function onToolResult(result) {
+    if (result.isError) return show(`<p class="status error">${esc(textOf(result))}</p>`);
+    let planId;
+    try {
+      planId = (result.structuredContent || JSON.parse(textOf(result))).planId;
+    state.planId = planId;
+    } catch {
+      return show('<p class="status error">The plan came back in a form this view can’t read.</p>');
+    }
+    if (!planId) return show('<p class="status error">The plan has no planId.</p>');
+    show('<p class="status">Loading every country…</p>');
+    try {
+      const r = await request('tools/call', { name: 'plan_countries', arguments: { planId } });
+      if (r.isError) throw new Error(textOf(r));
+      render(r.structuredContent || JSON.parse(textOf(r)));
+    } catch (e) {
+      show(`<p class="status error">${esc(e.message)}</p>`);
+    }
+  }
+
+  const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+  const show = (html) => { app.innerHTML = html; };
+
+  const FILTERS = [
+    ['changes', 'Changes', (r) => r.change],
+    ['banded', 'Discounted', (r) => r.status === 'banded' || r.status === 'override'],
+    ['full', 'Full price', (r) => r.status !== 'banded' && r.status !== 'override'],
+    ['warnings', 'Warnings', (r) => r.warnings.length > 0],
+    ['all', 'All', () => true],
+  ];
+  const INCOME = { 'Low income': 'Low', 'Lower middle income': 'Lower middle', 'Upper middle income': 'Upper middle', 'High income': 'High' };
+
+  let data = null;
+  const state = { filter: 'changes', q: '', sort: 'name', dir: 1, open: new Set(), planId: null, apply: { phase: 'idle' }, undo: { phase: 'idle' } };
+
+  // ---- Apply: the person's click here, and their confirmation here, stand in for the
+  // client's own confirmation dialog, which the Claude desktop app doesn't have. ----
+  const changesText = (s) => {
+    const parts = [s.changes.apple ? `${s.changes.apple} App Store` : '', s.changes.google ? `${s.changes.google} Google Play` : ''].filter(Boolean);
+    return `${parts.join(' and ')} ${s.changes.apple + s.changes.google === 1 ? 'change' : 'changes'}`;
+  };
+
+  function applyBar(d) {
+    const a = state.apply;
+    const what = changesText(d.summary);
+    switch (a.phase) {
+      case 'idle':
+        return d.canApply ? `<div class="apply"><button class="primary" data-apply="start">Apply ${esc(what)}</button><span class="muted">Nothing is written until you confirm.</span></div>` : '';
+      case 'confirm':
+        return `<div class="apply"><p><b>Write ${esc(what)} to the stores?</b> Worldwide saves the current prices first, so they can be put back, then re-reads the stores to check that every price took.</p><button class="primary" data-apply="go">Apply now</button><button class="chip" data-apply="cancel">Cancel</button></div>`;
+      case 'running':
+        return '<div class="apply" role="status"><span class="spinner"></span>Writing, then re-reading the stores. This can take a minute.</div>';
+      case 'done': {
+        const r = a.result;
+        if (!r.applied) return `<div class="apply bad" role="status"><p><b>Not applied.</b> ${esc(r.reason || '')}</p></div>`;
+        if (r.verified) return `<div class="apply ok" role="status"><p><b>Applied and verified.</b> Every price written now matches the plan. Prices take a few hours to reach buyers.</p>${undoBar(r)}</div>`;
+        return `<div class="apply bad" role="status"><p><b>Applied, but some prices did not take:</b></p><ul>${r.didNotTake.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>${undoBar(r)}</div>`;
+      }
+      case 'error':
+        return `<div class="apply bad" role="status"><p><b>Not applied.</b> ${esc(a.message)}</p></div>`;
+    }
+    return '';
+  }
+
+  // Undo: put back the prices from before this apply, from the snapshot it took. Same pattern as Apply.
+  function undoBar(r) {
+    const u = state.undo;
+    if (!r.snapshot) return '';
+    switch (u.phase) {
+      case 'idle':
+        return '<button class="primary" data-undo="start">Restore previous prices</button><span class="muted">Puts back the prices from before this apply.</span>';
+      case 'confirm':
+        return '<p><b>Put back the prices from before this apply?</b> Worldwide saves the current prices first, then re-reads the stores to check that every price took.</p><button class="primary" data-undo="go">Restore now</button><button class="chip" data-undo="cancel">Cancel</button>';
+      case 'running':
+        return '<p class="busy"><span class="spinner"></span>Restoring, then re-reading the stores. This can take a minute.</p>';
+      case 'done': {
+        const x = u.result;
+        if (!x.restored) return `<p><b>Not restored.</b> ${esc(x.reason || '')}</p>`;
+        if (x.verified) return '<p><b>Restored and verified.</b> The prices from before this apply are back.</p>';
+        return `<p><b>Restored, but some prices did not take:</b></p><ul>${x.didNotTake.map((t) => `<li>${esc(t)}</li>`).join('')}</ul>`;
+      }
+      case 'error':
+        return `<p><b>Not restored.</b> ${esc(u.message)}</p>`;
+    }
+    return '';
+  }
+
+  async function onUndo(action) {
+    if (action === 'start') state.undo = { phase: 'confirm' };
+    else if (action === 'cancel') state.undo = { phase: 'idle' };
+    else if (action === 'go' && state.undo.phase === 'confirm') {
+      state.undo = { phase: 'running' };
+      draw(true);
+      try {
+        const r = await request('tools/call', { name: 'restore_from_view', arguments: { snapshot: state.apply.result.snapshot } });
+        if (r.isError) throw new Error(textOf(r));
+        state.undo = { phase: 'done', result: r.structuredContent || JSON.parse(textOf(r)) };
+      } catch (e) {
+        state.undo = { phase: 'error', message: e.message };
+      }
+      const u = state.undo;
+      const text = u.phase === 'error' || !u.result.restored
+        ? `The person clicked Restore previous prices in the plan view after applying ${state.planId}; nothing was restored: ${u.message || u.result.reason || ''}`
+        : `The person restored the prices from before ${state.planId} from the plan view${u.result.verified ? ', verified by a re-read' : `; some did not take: ${u.result.didNotTake.join('; ')}`}. The stores no longer match that plan.`;
+      request('ui/update-model-context', { content: [{ type: 'text', text }] }).catch(() => {});
+    }
+    draw(true);
+  }
+
+  async function onApply(action) {
+    if (action === 'start') state.apply = { phase: 'confirm' };
+    else if (action === 'cancel') state.apply = { phase: 'idle' };
+    else if (action === 'go' && state.apply.phase === 'confirm') {
+      state.apply = { phase: 'running' };
+      draw(true);
+      try {
+        const r = await request('tools/call', { name: 'apply_from_view', arguments: { planId: state.planId } });
+        if (r.isError) throw new Error(textOf(r));
+        state.apply = { phase: 'done', result: r.structuredContent || JSON.parse(textOf(r)) };
+      } catch (e) {
+        state.apply = { phase: 'error', message: e.message };
+      }
+      tellClaude();
+    }
+    draw(true);
+  }
+
+  // So the conversation knows prices changed, where the host takes it. Nothing breaks if not.
+  function tellClaude() {
+    const a = state.apply;
+    const r = a.result;
+    const text =
+      a.phase === 'error' ? `The person clicked Apply in the plan view for ${state.planId}; it was not applied: ${a.message}`
+      : !r.applied ? `The person clicked Apply in the plan view for ${state.planId}; it was not applied: ${r.reason || ''}`
+      : `The person applied ${state.planId} from the plan view. ${r.note || ''} Snapshot for restore: ${r.snapshot || 'none'}.`;
+    request('ui/update-model-context', { content: [{ type: 'text', text }] }).catch(() => {});
+  }
+
+  function render(d) {
+    data = d;
+    if (!d.countries.some((r) => r.change)) state.filter = 'banded';
+    draw();
+  }
+
+  function cell(store, name) {
+    if (!store) return `<td class="na" title="${esc(name)} doesn’t sell here">Not available</td>`;
+    if (store.inSync) return `<td>${price(store.current)}</td>`;
+    // "USD 0.99 → 0.49": the currency once when it stays the same.
+    const [cur, amount] = store.target.split(' ');
+    const to = store.current.startsWith(cur + ' ') ? esc(amount) : price(store.target);
+    return `<td><span class="muted">${price(store.current)}</span> → <span class="to">${to}</span></td>`;
+  }
+
+  // Currency codes name themselves on hover: ARS -> Argentine Peso. The browser knows the names.
+  let currencyNames = null;
+  try { currencyNames = new Intl.DisplayNames(['en'], { type: 'currency' }); } catch {}
+  const currency = (code) => {
+    let n = null;
+    try { n = currencyNames && currencyNames.of(code); } catch {}
+    return n && n !== code ? `<abbr title="${esc(n)}">${esc(code)}</abbr>` : esc(code);
+  };
+  /** "ARS 1600" with the code named on hover. */
+  const price = (text) => { const [c, ...rest] = String(text).split(' '); return rest.length ? `${currency(c)} ${esc(rest.join(' '))}` : esc(text); };
+  /** A sentence with every "XXX 1.23" price's code named on hover. */
+  const prose = (text) => esc(text).replace(/\b([A-Z]{3})(?= \d)/g, (m, c) => currency(c));
+
+  // A flag before each name, from its ISO 3166 code. Windows shows emoji flags as two letters, so none there.
+  const FLAGS = !/Windows/.test(navigator.userAgent);
+  const flag = (iso2) => (FLAGS && iso2 && /^[A-Z]{2}$/.test(iso2) ? `<span class="flag" aria-hidden="true">${String.fromCodePoint(...[...iso2].map((ch) => 0x1f1e6 + ch.charCodeAt(0) - 65))}</span>` : '');
+
+  function sortKey(r) {
+    switch (state.sort) {
+      case 'level': return r.level ?? Infinity;
+      case 'usd': return Number(r.usd);
+      default: return r.name;
+    }
+  }
+
+  /**
+   * Redraw. `keep` keeps the table's scroll position (and focus on a row), for changes that leave
+   * the list as it is: opening a row, Apply, Restore. A new filter, sort or search starts at the top.
+   */
+  function draw(keep = false) {
+    const scroller = app.querySelector('.scroll');
+    const top = keep && scroller ? scroller.scrollTop : 0;
+    const focused = keep && document.activeElement && document.activeElement.dataset ? document.activeElement.dataset.key : undefined;
+    const d = data;
+    const f = FILTERS.find(([k]) => k === state.filter)[2];
+    const q = state.q.trim().toLowerCase();
+    const rows = d.countries
+      .filter(f)
+      .filter((r) => !q || r.name.toLowerCase().includes(q) || r.key.toLowerCase() === q || (r.google && r.google.region.toLowerCase() === q))
+      .sort((a, b) => {
+        const x = sortKey(a), y = sortKey(b);
+        return (x < y ? -1 : x > y ? 1 : 0) * state.dir || a.name.localeCompare(b.name);
+      });
+    const s = d.summary;
+    const hasApple = d.apple;
+    const hasGoogle = d.google;
+    const arrow = (k) => (state.sort === k ? (state.dir > 0 ? ' ↑' : ' ↓') : '');
+    const changes = [s.changes.apple ? `<b>${s.changes.apple}</b> on the App Store` : '', s.changes.google ? `<b>${s.changes.google}</b> on Google Play` : ''].filter(Boolean).join('<span class="sep">·</span>');
+
+    show(`
+      <div class="eyebrow">${esc(d.app)}</div>
+      <h1>${esc(d.product)}<span class="kind">${esc(d.productType)}</span></h1>
+      <dl class="facts">
+        <dt>Base price</dt><dd>${esc(d.base)}, tolerance ${esc(d.tolerance)}</dd>
+        <dt>Discounts</dt><dd>${d.bands.split(', ').map(esc).join('<span class="sep">·</span>')}</dd>
+        <dt>Changes</dt><dd>${changes || 'None: every store is in sync'}<span class="sep">·</span>${state.undo.result && state.undo.result.restored ? 'applied, then restored' : state.apply.result && state.apply.result.applied ? 'applied' : 'nothing written yet'}</dd>
+        <dt>Countries</dt><dd><b>${s.banded}</b> discounted<span class="sep">·</span><b>${s.excluded}</b> high income<span class="sep">·</span><b>${s.skipped}</b> data guard<span class="sep">·</span><b>${s.noData}</b> no data${s.warnings ? `<span class="sep">·</span><span class="warn"><b>${s.warnings}</b> warnings</span>` : ''}</dd>
+      </dl>
+      ${applyBar(d)}
+      <div class="bar">
+        <div class="chips" role="group" aria-label="Show">
+          ${FILTERS.map(([k, label, fn]) => `<button class="chip" data-filter="${k}" aria-pressed="${state.filter === k}">${label}<span class="n">${d.countries.filter(fn).length}</span></button>`).join('')}
+        </div>
+        <input type="search" placeholder="Find a country" aria-label="Find a country" value="${esc(state.q)}">
+      </div>
+      <div class="scroll">
+        ${rows.length ? `<table>
+          <thead><tr>
+            <th><button data-sort="name">Country${arrow('name')}</button></th>
+            <th class="wide">Income</th>
+            <th class="num opt"><button data-sort="level" title="Prices there as a share of US prices (World Bank price level)">vs US${arrow('level')}</button></th>
+            <th class="num"><button data-sort="usd">US$${arrow('usd')}</button></th>
+            ${hasApple ? '<th>App Store</th>' : ''}
+            ${hasGoogle ? '<th>Google Play</th>' : ''}
+          </tr></thead>
+          <tbody>${rows.map((r) => {
+            const open = state.open.has(r.key);
+            const cols = 4 + (hasApple ? 1 : 0) + (hasGoogle ? 1 : 0);
+            return `<tr class="row${r.change ? ' changed' : ''}" tabindex="0" data-key="${esc(r.key)}" aria-expanded="${open}">
+              <td class="name">${flag(r.iso2)}${esc(r.name)}${r.warnings.length ? ' <span class="warn" title="Has a warning">⚠</span>' : ''}</td>
+              <td class="wide muted">${esc(INCOME[r.income] || r.income || '–')}</td>
+              <td class="num opt">${r.level == null ? '–' : `${Math.round(r.level * 100)}%`}</td>
+              <td class="num">${r.status === 'banded' || r.status === 'override' ? esc(r.usd) : `<span class="muted">${esc(r.usd)}</span>`}</td>
+              ${hasApple ? cell(r.apple, 'The App Store') : ''}
+              ${hasGoogle ? (r.playByHand ? `<td>${price(r.playByHand.target)} <span class="muted">by hand</span></td>` : cell(r.google, 'Google Play')) : ''}
+            </tr>${open ? `<tr class="detail"><td colspan="${cols}"><p>${prose(r.story[0])}</p>${r.story.slice(1).map((t) => `<div class="store">${prose(t)}</div>`).join('')}${r.warnings.map((w) => `<div class="w">${esc(w.message)}</div>`).join('')}</td></tr>` : ''}`;
+          }).join('')}</tbody>
+        </table>` : '<p class="empty">No countries match.</p>'}
+      </div>
+      ${embedded ? footer(d) : ''}`);
+    if (top) app.querySelector('.scroll').scrollTop = top;
+    if (focused) app.querySelector(`tr.row[data-key="${CSS.escape(focused)}"]`)?.focus({ preventScroll: true });
+
+    app.querySelectorAll('[data-filter]').forEach((b) => b.addEventListener('click', () => { state.filter = b.dataset.filter; draw(); }));
+    app.querySelectorAll('[data-sort]').forEach((b) => b.addEventListener('click', () => {
+      state.dir = state.sort === b.dataset.sort ? -state.dir : 1;
+      state.sort = b.dataset.sort;
+      draw();
+    }));
+    app.querySelectorAll('[data-undo]').forEach((b) => b.addEventListener('click', () => { b.disabled = true; void onUndo(b.dataset.undo); }));
+    app.querySelectorAll('[data-apply]').forEach((b) => b.addEventListener('click', () => { b.disabled = true; void onApply(b.dataset.apply); }));
+    const toggle = (tr) => { const k = tr.dataset.key; state.open.has(k) ? state.open.delete(k) : state.open.add(k); draw(true); };
+    app.querySelectorAll('tr.row').forEach((tr) => {
+      tr.addEventListener('click', () => toggle(tr));
+      tr.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggle(tr); } });
+    });
+    const search = app.querySelector('input[type="search"]');
+    search.addEventListener('input', () => {
+      state.q = search.value;
+      const at = search.selectionStart;
+      draw();
+      const again = app.querySelector('input[type="search"]');
+      again.focus();
+      again.setSelectionRange(at, at);
+    });
+  }
+
+  /** Under a page read without Claude: when it was planned, from what, and that it changes nothing. */
+  function footer(d) {
+    let when = d.createdAt;
+    try { when = new Date(d.createdAt).toLocaleString(undefined, { dateStyle: 'medium', timeStyle: 'short' }); } catch {}
+    return `<p class="foot">Planned ${esc(when)} from live store prices and World Bank data (${esc(d.dataset)}), by Worldwide. This page changes nothing.</p>`;
+  }
+
+  if (embedded) {
+    document.documentElement.classList.add('standalone');
+    try {
+      render(JSON.parse(embedded.textContent));
+    } catch (e) {
+      show(`<p class="status error">This page’s plan can’t be read: ${esc(e.message)}</p>`);
+    }
+  }
+})();
+</script>
+</body>
+</html>

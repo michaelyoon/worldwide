@@ -1,0 +1,14 @@
+{
+  "$schema": "https://typedoc.org/schema.json",
+  "name": "worldwide-pricing",
+  "entryPoints": ["../src/index.ts"],
+  "tsconfig": "./tsconfig.json",
+  "out": "api",
+  "readme": "none",
+  "excludePrivate": true,
+  "excludeInternal": true,
+  "sort": ["kind", "source-order"],
+  "navigation": { "includeCategories": false, "includeGroups": true },
+  "validation": { "notExported": true, "invalidLink": true },
+  "disableSources": true
+}

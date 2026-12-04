@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "worldwide": {
+      "command": "bunx",
+      "args": ["--package", "worldwide-pricing@0.1.0", "worldwide", "mcp"]
+    }
+  }
+}

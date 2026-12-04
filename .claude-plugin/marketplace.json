@@ -1,0 +1,14 @@
+{
+  "name": "worldwide",
+  "owner": {
+    "name": "Michael Yoon"
+  },
+  "description": "Worldwide: purchasing-power-adjusted app prices, as a Claude Code plugin.",
+  "plugins": [
+    {
+      "name": "worldwide",
+      "source": "./plugin",
+      "description": "Purchasing-power-adjusted app prices on the App Store and Google Play: plan, explain and apply them by asking Claude. Needs Bun."
+    }
+  ]
+}

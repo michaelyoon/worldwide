@@ -1,0 +1,12 @@
+node_modules/
+dist/
+*.log
+.DS_Store
+
+# Credentials, in case one is ever dropped in here.
+secrets/
+*.p8
+*service-account*.json
+
+# Generated API reference (bun run docs).
+docs/api/

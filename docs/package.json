@@ -1,0 +1,15 @@
+{
+  "name": "worldwide-docs",
+  "private": true,
+  "description": "API reference for worldwide-pricing, built with TypeDoc",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "build": "typedoc",
+    "open": "typedoc && open api/index.html"
+  },
+  "devDependencies": {
+    "typedoc": "0.28.20",
+    "typescript": "6.0.3"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  // TypeDoc runs on TypeScript 6 (it doesn't support 7 yet), so this package has its own copy.
+  // Only the library's source is documented.
+  "extends": "../tsconfig.json",
+  "include": ["../src"]
+}

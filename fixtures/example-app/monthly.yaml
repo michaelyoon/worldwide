@@ -1,0 +1,15 @@
+# The subscription in monthly-plan.json.gz: a read-only plan of a test subscription that reaches no
+# buyers (on the App Store never submitted, on Play a draft base plan), at each store's conversion
+# of $4.99 everywhere. tools/scrub-recording.ts replaced the account's IDs with these.
+app: example-app
+products:
+  - id: monthly
+    type: subscription
+    existingSubscribers: keep
+    base: { price: 4.99 }
+    apple: { bundleId: com.example.app, productId: example_monthly }
+    google: { packageName: com.example.app, productId: example_monthly, basePlanId: example-monthly-base-plan }
+tolerance: 0.1
+credentials:
+  apple: { keyFile: asc.json }
+  google: { serviceAccountFile: play.json }
