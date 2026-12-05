@@ -205,10 +205,10 @@ export function planJson(h: PlanHeader, rows: readonly PlanRow[]) {
 }
 
 /** What happens to people already subscribed, in words. */
-function existingText(existing: 'keep' | 'lower', moved: number, places: string): string {
+function existingText(existing: 'keep' | 'lower', moved: number, place: 'territory' | 'region'): string {
   if (existing === 'keep') return 'People already subscribed keep what they pay.';
   if (!moved) return 'People already subscribed keep what they pay: no price goes down.';
-  return `People already subscribed move to the lower price in ${moved} ${places}, and keep theirs where it goes up.`;
+  return `People already subscribed move to the lower price in ${moved} ${moved === 1 ? place : place === 'territory' ? 'territories' : 'regions'}, and keep theirs where it goes up.`;
 }
 
 /** What apply would send, store by store. Both stores take only whole objects, so this says so. */
@@ -241,7 +241,7 @@ export function renderWrites(w: WriteSummary): string {
     lines.push([
       'App Store',
       a.write
-        ? `a new price in ${a.changed} territor${a.changed === 1 ? 'y' : 'ies'}; the other ${a.territories - a.changed} keep theirs. ${existingText(sub.existingSubscribers, a.moved, 'territories')}`
+        ? `a new price in ${a.changed} territor${a.changed === 1 ? 'y' : 'ies'}; the other ${a.territories - a.changed} keep theirs. ${existingText(sub.existingSubscribers, a.moved, 'territory')}`
         : 'no write',
     ]);
   }
@@ -250,7 +250,7 @@ export function renderWrites(w: WriteSummary): string {
     lines.push([
       'Google Play',
       g.write
-        ? `update the subscription with all ${g.regions} regions of the base plan (Play accepts them only together): ${g.changed} change, ${g.regions - g.changed} resent as they are. ${existingText(sub.existingSubscribers, g.moved, 'regions')}`
+        ? `update the subscription with all ${g.regions} regions of the base plan (Play accepts them only together): ${g.changed} change, ${g.regions - g.changed} resent as they are. ${existingText(sub.existingSubscribers, g.moved, 'region')}`
         : 'no write',
     ]);
   }
